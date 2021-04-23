@@ -6,6 +6,7 @@ Poslovanje hotela uvelike je otežano iz razloga što mnogi nemaju svoj sustav z
 * Lorena Župan 
 * Lucija Žužul
 * Marta Mataija
+
 **Mentor: Zlatko Stapić**
 
 Ime i prezime | E-mail adresa (FOI) | JMBAG | Github korisničko ime
