@@ -33,3 +33,5 @@ Prilikom dolaska gosta u hotel, zaposlenik ga prijavljuje i po odlasku ga odjavl
 
 ## Tehnologije i oprema
 .NET (Visual Studio), GitHub, GitHub Classroom, TeamGant, Word, MSSQL, Draw.io, Visual Paradigm
+
+## Sadržaj
