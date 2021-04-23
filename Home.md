@@ -19,17 +19,16 @@ Ovaj projekt je usmjeren na izradu aplikacije koja će korisnicima olakšati rez
 3. Rezervacija soba
 4. Prijava/odjava gosta
 
-## Prijava/odjava korisnika
+### Prijava/odjava korisnika
 Pri pokretanju aplikacije korisnik se može ulogirati kao administrator, zaposlenik ili gost. Kako bi se ulogirao kao administrator ili zaposlenik potrebno je unjeti prethodno dodjeljeno korisničko ime i lozinku, dok za prijavu kao gost nije potrebno unositi navedeno. 
 
-## Pregled soba
+### Pregled soba
 Svi korisnici imaju mogućnost pregleda soba. Administrator može dodavati/uređivati slobodne sobe ovisno o potrebama hotela. Zaposlenik ima pregled nad sobama samo onoga hotela u kojem je zaposlen. Također, može kreirati i ispisivati izvješća o rezervacijama/stanju soba za odabrani vremenski period koji izvozi u PDF formatu. Gost ima mogućnost pregleda svih soba za odabrani vremenski period. Pri pregledu sobe gost ima mogućnost slanja upita hotelu putem forme.
 
-
-## Rezervacija soba
+### Rezervacija soba
 Gostu je nakon pregleda sobe omogućena rezervacija iste. Pri rezervaciji dužan je ostaviti osobne podatke i kontakt (telefon i e-mail). Plaćanje rezervirane sobe mora biti provedeno najkasnije 7 dana prije termina rezervacije, dok je u iznimnim slučajevima moguće rezervirati last-minute ponudu koju je potrebno platiti odmah. U suprotnom se rezervacija otkazuje. Pri rezervaciji gost ima mogućnost slanja upita hotelu putem forme.
 
-## Prijava/odjava gosta
+### Prijava/odjava gosta
 Prilikom dolaska gosta u hotel, zaposlenik ga prijavljuje i po odlasku ga odjavljuje. Gost je također u mogućnosti ostaviti feedback tj. recenziju o svom boravku u hotelu. Tokom boravka u hotelu gost može prijaviti kvar putem forme. 
 
 ## Tehnologije i oprema
