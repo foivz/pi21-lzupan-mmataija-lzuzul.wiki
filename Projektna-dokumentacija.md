@@ -6,4 +6,9 @@ Kao referencu pri odabiru metodike korištene su knjige "Systems Analysis and De
 
 ![Vodopadni model podataka](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/Djelomi%C4%8Dno%20inkrementalni%20model%20razvoja.png?raw=true)
 
-## Metodika razvoja
+## Terminski plan projekta
+
+Terminski plan projekta izrađen je u programu Microsoft Project Professional 2019. Projekt je započeo 1. ožujka 2021. godine,dok je planirano vrijeme završetka 18. lipnja 2021. godine. Navedeni rok je definiran s obzirom na temeljni plan projekta koji sadrži sve aktivnosti koje će biti odrađene pri realizaciji programskog proizvoda.Ljudski resursi s kojima raspolažemo su članovi tima r21--lzupan-mmataija-lzuzul: Lorena Župan, Marta Mataija i Lucija Žužul. Kako bismo uspješno realizirali projekt potrebna su nam materijalna sredstva kao što su desktop računalo, printer i skener te internetska veza.
+Trenutno raspolažemo s 4 računala koja nam omogućuju paralelno izvršavanje zadataka. Naravno, određene zadatke obavljamo kroz razne online sastanke putem Discorda radi što bolje usklađenosti pojedinih dijelova aplikacije i iz razloga što svi ljudski resursi nisu na istoj lokaciji. To se prvenstveno odnosi na dodjelu zadataka pojedinom članu tima te kreiranje dokumentacije vezane uz sam projekt. Kako bi projekt bio realiziran unutar definiranog roka, radno vrijeme članova tima je 25 sati tjedno, odnosno 3 do 5 sati dnevno od ponedjeljka do nedjelje. Ovisno o obvezama članova tima te zahtjevnosti pojedinog zadatka moguće su odstupanja od radnog vremena.
+
+
