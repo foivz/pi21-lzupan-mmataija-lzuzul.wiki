@@ -10,13 +10,15 @@ Poslovanje hotela uvelike je otežano iz razloga što mnogi nemaju svoj sustav z
 
 **Mentor: Zlatko Stapić**
 
-Ime i prezime | E-mail adresa (FOI) | JMBAG | Github korisničko ime
-------------  | ------------------- | ----- | ---------------------
-Lorena Župan | lzupan@foi.hr | 0016136561 | lzupan
-Lucija Žužul | lzuzul@foi.hr | 0016136904 | Lucija-pitalica
-Marta Mataija | mmataija@foi.hr | 0016137670 | mmataija
+## Opis aplikacijske domene
 
-## Specifikacija projekta
+Ovaj projekt je usmjeren na izradu aplikacije koja će korisnicima olakšati rezervaciju, pregled, prijavu kvarova, postavljanje upita, i ostale aktivnosti povezane s hotelskim smještajem. Uz user-friendly korisničko sučelje korisnici će u svega nekoliko jednostavnih koraka moći pregledati i rezervirati hotelsku sobu. Ova aplikacija osmišljena je kako bi se olakšala komunikacija između zaposlenika i gosta. Za sada se većina transakcija odvija putem direktne komunikacije, međutim mi ćemo omogućiti online komunikaciju. Do sada se rezervacija soba za ovaj hotel vršila putem Booking.com, fizičkim ili telelfonskim putem. Mi želimo postići da se sve rezervacije odvijajaju putem online forme. Ukoliko rezervacija nije plaćena 7 dana unaprijed ona se briše. Najkasnije 7 dana prije dolaska moguće je platiti rezervaciju. Također, postoje iznimni slučajevi kada netko otkaže svoju rezervaciju te tada hotel nudi mogućnost last-minute ponude. 
+
+1. Prijava/odjava korisnika
+2. Pregled soba
+3. Rezervacija soba
+4. Prijava/odjava gosta
+
 
 
 Oznaka | Naziv | Kratki opis | Odgovorni član tima
