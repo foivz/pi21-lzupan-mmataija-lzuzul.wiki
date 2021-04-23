@@ -12,26 +12,25 @@ Poslovanje hotela uvelike je otežano iz razloga što mnogi nemaju svoj sustav z
 
 ## Opis aplikacijske domene
 
-Ovaj projekt je usmjeren na izradu aplikacije koja će korisnicima olakšati rezervaciju, pregled, prijavu kvarova, postavljanje upita, i ostale aktivnosti povezane s hotelskim smještajem. Uz user-friendly korisničko sučelje korisnici će u svega nekoliko jednostavnih koraka moći pregledati i rezervirati hotelsku sobu. Ova aplikacija osmišljena je kako bi se olakšala komunikacija između zaposlenika i gosta. Za sada se većina transakcija odvija putem direktne komunikacije, međutim mi ćemo omogućiti online komunikaciju. Do sada se rezervacija soba za ovaj hotel vršila putem Booking.com, fizičkim ili telelfonskim putem. Mi želimo postići da se sve rezervacije odvijajaju putem online forme. Ukoliko rezervacija nije plaćena 7 dana unaprijed ona se briše. Najkasnije 7 dana prije dolaska moguće je platiti rezervaciju. Također, postoje iznimni slučajevi kada netko otkaže svoju rezervaciju te tada hotel nudi mogućnost last-minute ponude. 
+Ovaj projekt je usmjeren na izradu aplikacije koja će korisnicima olakšati rezervaciju, pregled, prijavu kvarova, postavljanje upita, i ostale aktivnosti povezane s hotelskim smještajem. Uz user-friendly korisničko sučelje korisnici će u svega nekoliko jednostavnih koraka moći pregledati i rezervirati hotelsku sobu. Ova aplikacija osmišljena je kako bi se olakšala komunikacija između zaposlenika i gosta. Za sada se većina transakcija odvija putem direktne komunikacije, međutim mi ćemo omogućiti online komunikaciju. Do sada se rezervacija soba za ovaj hotel vršila putem Booking.com, fizičkim ili telelfonskim putem. Mi želimo postići da se sve rezervacije odvijajaju putem online forme. Ukoliko rezervacija nije plaćena 7 dana unaprijed ona se briše. Najkasnije 7 dana prije dolaska moguće je platiti rezervaciju. Također, postoje iznimni slučajevi kada netko otkaže svoju rezervaciju te tada hotel nudi mogućnost last-minute ponude čije je troškove potrebno podmiriti odmah. Prilikom rezervacije sobe gostu dolazi email s podacima za rezervaciju, a jedan dan prije rezerviranog termina dobiva podsjetnik. Domena aplikacije obuhvaća sljedeće funkcionalnosti:
 
 1. Prijava/odjava korisnika
 2. Pregled soba
 3. Rezervacija soba
 4. Prijava/odjava gosta
 
+## Prijava/odjava korisnika
+Pri pokretanju aplikacije korisnik se može ulogirati kao administrator, zaposlenik ili gost. Kako bi se ulogirao kao administrator ili zaposlenik potrebno je unjeti prethodno dodjeljeno korisničko ime i lozinku, dok za prijavu kao gost nije potrebno unositi navedeno. 
+
+## Pregled soba
+Svi korisnici imaju mogućnost pregleda soba. Administrator može dodavati/uređivati slobodne sobe ovisno o potrebama hotela. Zaposlenik ima pregled nad sobama samo onoga hotela u kojem je zaposlen. Također, može kreirati i ispisivati izvješća o rezervacijama/stanju soba za odabrani vremenski period koji izvozi u PDF formatu. Gost ima mogućnost pregleda svih soba za odabrani vremenski period. Pri pregledu sobe gost ima mogućnost slanja upita hotelu putem forme.
 
 
-Oznaka | Naziv | Kratki opis | Odgovorni član tima
------- | ----- | ----------- | -------------------
-F01 | Prijava zaposlenika, admina ili gosta |Prije korištenja aplikacije korisnik se treba prijaviti kao zaposlenik, admin ili pristupiti kao gost.| Lucija Žužul
-F02 | Pregled soba |Gost pregledava sve sobe koje su dostupne za rezervaciju u hotelu u željenom terminu. Zaposlenik i admin također imaju pristup pregledu soba. | Marta Mataija
-F03 | Rezervacija sobe |Ukoliko gostu odgovara soba koja je dostupna, rezervira ju na određeno vrijeme. | Marta Mataija
-F04 | Prijava i odjava gosta |Kada gost dođe u hotel, zaposlenik ga prijavljuje i po odlasku ga odjavljuje. | Lucija Žužul
-F05 | Recenzija |Nakon boravka u hotelu gost ima mogućnost ocjenjivanja usluge te ostavljanja komentara. | Lorena Župan
-F06 | Prijava kvara |Ukoliko gost za vrijeme boravka u hotelu primjeti kvar, može ga prijaviti putem forme. | Lorena Župan
-F07 | Dodavanje i brisanje zaposlenika | Admin ima mogućnost dodavanja ili brisanja zaposlenika. | Lorena Župan
-F08 | Obavijesti | Zaposlenik dobiva obavijesti o prijavi kvara, upitima, recenzijama gosta i željenoj rezervaciji. Kada zaposlenik potvrdi rezervaciju, gost dobiva obavijest o uspješnoj rezervaciji.  | Marta Mataija
-F09 | Upiti | Gost ima mogućnost slanja upita o smještaju. Na upite odgovara zaposlenik. | Lucija Žužul
+## Rezervacija soba
+Gostu je nakon pregleda sobe omogućena rezervacija iste. Pri rezervaciji dužan je ostaviti osobne podatke i kontakt (telefon i e-mail). Plaćanje rezervirane sobe mora biti provedeno najkasnije 7 dana prije termina rezervacije, dok je u iznimnim slučajevima moguće rezervirati last-minute ponudu koju je potrebno platiti odmah. U suprotnom se rezervacija otkazuje. Pri rezervaciji gost ima mogućnost slanja upita hotelu putem forme.
+
+## Prijava/odjava gosta
+Prilikom dolaska gosta u hotel, zaposlenik ga prijavljuje i po odlasku ga odjavljuje. Gost je također u mogućnosti ostaviti feedback tj. recenziju o svom boravku u hotelu. Tokom boravka u hotelu gost može prijaviti kvar putem forme. 
 
 ## Tehnologije i oprema
-.NET (Visual Studio), GitHub, GitHub Classroom, TeamGant, Word, MySQL, Draw.io, Visual Paradigm
+.NET (Visual Studio), GitHub, GitHub Classroom, TeamGant, Word, MSSQL, Draw.io, Visual Paradigm
