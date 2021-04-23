@@ -2,7 +2,8 @@
 # Aplikacija za rad hotela
 ## Informacije o projektu
 Poslovanje hotela uvelike je otežano iz razloga što mnogi nemaju svoj sustav za rezervaciju soba, već za to koriste Booking.com. Cilj ove aplikacije je olakšavanje postupka rezervacije sobe od strane gosta i pregleda rezervacija od strane zaposlenika. 
-**Članovi tima**
+
+**Članovi tima:**
 * Lorena Župan 
 * Lucija Žužul
 * Marta Mataija
