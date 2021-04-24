@@ -80,6 +80,8 @@ Svaka prijava kvara bit će zabilježena u bazu podataka kako bi kasnije mogla b
 
 Dizajn i unutarnja logika komponenata bit će prikazana od visoke razine apstrakcije prema nižoj razini apstrakcije. Na sljedećoj slici prikazan je dijagram visoke razine apstrakcije čija je namjena prikaz arhitekture zahtjevanog sustava. //
 
+![Arhitektura sustava](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/ArhitekturaSustava.vpd.png?raw=true)
+
 ### 2.6 Korištenje aplikacije
 
 Na temelju funkcionalnih zahtjeva navedenih u _Specifikaciji korisničkih zahtjeva_ za svaku od uloga u aplikaciji izrađeni su dijagrami slučajeva.
