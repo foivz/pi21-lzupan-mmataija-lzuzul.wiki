@@ -10,18 +10,71 @@ Ovaj dokument prije svega daje uvid u samu implementaciju programskog rješenja.
 * Zaposlenik - njegova uloga u aplikaciji je prijavljivanje i odjavljivanje gosta. Također, ima mogućnost pregleda soba i dobiva obavijesti o prijavama kvarova, upitima, recenzijama gosta i željenim terminima rezervacija. Zaposlenik potvrđuje ili odbija zahtjeve za rezervacijom te obrađuje prijave kvarova, upite i recenzije dobivene putem formi te kreira i ispisuje izvješća o rezervacijama/stanju soba u PDF formatu. 
 * Gost - pregledava dostupne sobe za željeni termin rezervacije te šalje zahtjev za rezervacijom. Ima mogućnost slanja upita pri rezervaciji i putem formi može prijaviti kvar za vrijeme svog boravka te po odlasku ostaviti recenziju. 
 
-_Svakoj ulozi dodijeljene su ovlasti uloge niže razine _
+_Svakoj ulozi dodijeljene su ovlasti uloge niže razine_
 
 ### 1.3 Funkcionalni zahtjevi
 Oznaka | Naziv | Opis funkcionalnosti 
 ------ | ----- | -------------------- 
-F01 | Početna | Prilikom pokretanja aplikacije otvara se stranica koja prikazuje najpopularnije hotele u okolici grada Rijeke. Gost s početne stranice može pristupiti formi pretrage soba te formama za rezervaciju te ukoliko želi rezervirati sobu pristupa formi za ostavljanje osobnih podataka. Također mu je dostupna forma za postavljanje upita. Zaposlenik s početne stranice može pristupiti formi pregleda soba te putem forme za prijavu/odjavu gosta može prijaviti gosta. Također, zaposlenik ima uvid u rezervacije soba. Također može izvesti popis rezervacija u PDF formatu, te zaprima obavijesti o formama o kvarovima, upitima i recenzijama koje je poslao zaposlenik. Ima mogućnost odgovaranja na navedene forme. Osim navedenog, zaposlenik može pristupiti formi vlastitog korisničkog računa na kojem ima mogućnost uređivanja osobnih informacija (slika profila, ime, prezime i sl.).  Administrator ima sve mogućnosti kao i uloge nižih razine te ima dodatnu mogućnost pristupa formi za dodavanje/brisanje soba u sustavu. Administrator ima sve mogućnosti kao i uloge nižih razina uz mogućnost pristupa formi na kojoj ima uvid u listu korisničkih računa kojima zatim može dodijeliti ulogu moderatora. Owner je vrhovna uloga u aplikaciji koja ima sve mogućnosti kao i uloge nižih razine te ima dodatnu mogućnost pristupa formi za pregled zahtjeva.
-F01 | Prijava zaposlenika, admina ili gosta |Prije korištenja aplikacije korisnik se treba prijaviti kao zaposlenik, admin ili pristupiti kao gost.
-F02 | Pregled soba |Gost pregledava sve sobe koje su dostupne za rezervaciju u hotelu u željenom terminu. Zaposlenik i admin također imaju pristup pregledu soba.
-F03 | Rezervacija sobe |Ukoliko gostu odgovara soba koja je dostupna, rezervira ju na određeno vrijeme.
-F04 | Prijava i odjava gosta |Kada gost dođe u hotel, zaposlenik ga prijavljuje i po odlasku ga odjavljuje.
-F05 | Recenzija |Nakon boravka u hotelu gost ima mogućnost ocjenjivanja usluge te ostavljanja komentara.
-F06 | Prijava kvara |Ukoliko gost za vrijeme boravka u hotelu primjeti kvar, može ga prijaviti putem forme.
-F07 | Dodavanje i brisanje zaposlenika | Admin ima mogućnost dodavanja ili brisanja zaposlenika.
-F08 | Obavijesti | Zaposlenik dobiva obavijesti o prijavi kvara, upitima, recenzijama gosta i željenoj rezervaciji. Kada zaposlenik potvrdi rezervaciju, gost dobiva obavijest o uspješnoj rezervaciji.
-F09 | Upiti | Gost ima mogućnost slanja upita o smještaju. Na upite odgovara zaposlenik.
+F01 | Početna | Prilikom pokretanja aplikacije otvara se stranica koja prikazuje najpopularnije hotele u okolici grada Rijeke. Gost s početne stranice može pristupiti formi pretrage soba te formama za rezervaciju te ukoliko želi rezervirati sobu pristupa formi za ostavljanje osobnih podataka. Također mu je dostupna forma za postavljanje upita. Zaposlenik s početne stranice može pristupiti formi pregleda soba te putem forme za prijavu/odjavu gosta može prijaviti gosta. Također, zaposlenik ima uvid u rezervacije soba. Također može izvesti popis rezervacija u PDF formatu, te zaprima obavijesti o formama o kvarovima, upitima i recenzijama koje je poslao zaposlenik. Ima mogućnost odgovaranja na navedene forme. Osim navedenog, zaposlenik može pristupiti formi vlastitog korisničkog računa na kojem ima mogućnost uređivanja osobnih informacija (slika profila, ime, prezime i sl.).  Administrator ima sve mogućnosti kao i uloge nižih razina te ima dodatnu mogućnost pristupa formi za dodavanje/brisanje soba u sustavu i za dodavanje/brisanje zaposlenika.
+F02 | Prijava zaposlenika, admina ili gosta |Pri ulasku u aplikacaiju korisnik se može prijaviti kao zaposlenik unošenjem svog korisničkog imena i lozinke ili kao administrator. Gost ne mora unositi podatke za prijavu pri pristupanju aplikaciji.
+F03 | Pregled soba |Gost pregledava sve sobe koje su dostupne za rezervaciju u hotelu u željenom terminu. Zaposlenik i admin također imaju pristup pregledu soba.
+F04 | Rezervacija sobe |Ukoliko gostu odgovara soba koja je dostupna, rezervira ju na određeno vrijeme putem forme. Kako bi rezervacija mogla biti provedena gost upisuje osobne podatke te ostavlja kontakt (telefon i email).  
+F05 | Prijava i odjava gosta |Pri dolasku gosta u hotel zaposlenik ga prijavljuje putem forme za prijavljivanje gosta, a po odlasku gosta iz hotela putem forme za odjavljivanje ga odjavljuje. 
+F06 | Recenzija |Nakon boravka u hotelu gost ima mogućnost ocjenjivanja usluge te ostavljanja komentara putem forme.
+F07 | Prijava kvara |Ukoliko gost za vrijeme boravka u hotelu primjeti ili prouzrokuje kvar, može ga prijaviti putem forme.
+F07 | Dodavanje i brisanje zaposlenika | Administrator ima mogućnost dodavanja ili brisanja zaposlenika u hotelu.
+F08 | Dodavanje i brisanje soba | Administrator ima mogućnost dodavanja ili brisanja hotelskih soba.
+F09 | Obavijesti | Zaposlenik dobiva obavijesti o prijavi kvara, upitima, recenzijama gosta i željenoj rezervaciji. Kada zaposlenik potvrdi rezervaciju, gost dobiva obavijest o uspješnoj rezervaciji na email te također jedan dan prije rezerviranog termina dobiva podsjetnik. Sve obavijesti zaposlenicima i gostima dolaze putem Windows servisa. Kroz sustav će biti omogućeno instaliranje te pokretanje i gašenje windows servisa.
+F10 | Upiti | Gost ima mogućnost slanja upita o smještaju putem forme. Na upite odgovara zaposlenik. 
+F11 | Izvještaji | Zaposlenik kreira i ispisuje izvješća o rezervaciji/stanju soba za određeni vremenski period u obliku PDF formata.
+
+### 1.4 Nefunkcionalni zahtjevi
+
+Nefunkcionalni zahtjevi opisuju kakav će sustav biti i tiču samog sustava.  S obzirom da opisuju karakteristike koje sustav mora imati te izračunavaju ograničenja na funkcionalnost sustava trebaju biti potpuni i konzistentni. Ukoliko se ne ispune ti zahtjevi može doći do velike poteškoće jer se oni ne mogu zaobići te time su u većoj mjeri kritičniji od funkcionalnih zahtjeva. Nefunkcionalni zahtjevi su često u konfliktu s funkcionalnim zahtjevima.
+1)	Iskoristivost je pojam koji se odnosi na ponovno korištenje određenih komponenti u programskom kodu što će rezultirati uštedom vremena, novca i rada. U aplikaciji uočavamo određene dijelove koda koji se koriste u više navrata te ih smještamo unutar funkcije/klase. U drugim dijelovima koda gdje će biti potrebni pozivat će se po potrebi kako ne bismo pisali isti kod nebrojeno puta.
+2)	Dostupnost se definira kao svojstvo usluge aplikacije koja mora biti u svakom trenutku pristupačna pogotovo na svim Windows platformama. Ukoliko to nije zadovoljeno, isporučitelj se obvezuje da će pogreške biti ispravljene u što kraćem roku. 
+3)	Performanse su mjerenja aplikacije prilikom odaziva  u različitim situacijama. Kod testiranja aplikacije uočavamo i mjerimo vrijeme potrebno za otvaranje pojedine forme, izvršavanje upita, sortiranje, filtriranje, pretraživanje, kreiranje i sl. Da bi aplikacija imala dobre performanse treba imati kratko vrijeme odziva na radnje korisnika i brzinu prilikom obrade podataka.
+4)	Dizajn je vezan uz korisničko sučelje koje mora biti user-friendly kako bi se korisnicima omogućilo što lakše korištenje, tj. treba biti intuitivno i vrlo jednostavno. To se postiže jednostavnim, a opet modernim izgledom. Uz to, odabirom opcije Help ili pritiskom na tipku F1, korisnik može dobiti dodatne informacije o radu i korištenju aplikacije.
+5)	Sigurnost se dijeli na privatnost i pristup. Privatnost je vezana uz privatnih podataka koje štiti lozinka, dok je pristup vezan uz uloge korisnika koji imaju definiran pristup elementima aplikacije.
+6)	Održivost je pojam koji označava stupanj mijenjanja, poboljšavanja i održavanja sustava tijekom vremena. Stupanj iskoristivosti svih komponenata, struktura i čitljivost koda su bitni u budućim nadogradnjama i promjenama aplikacije koja se prilagođava napretku tehnologije kako bi što duže i češće bila korištena.
+
+## 2. Specifikacija dizajna proizvoda
+
+### 2.1 Namjena aplikacije
+Aplikacija je namijenjena korisnicima koji će rezervirati smještaj u željenom hotelu te zaposlenicima koji će rezervacije lakše obrađivati tim putem.  Svrha same aplikacije je ubrzati proces rezervacije sobe te olakšati zaposlenicima uvid u rezervcije i samu organizaciju rada hotela. Uz user-friendly korisničko sučelje korisnici će u svega nekoliko jednostavnih koraka moći pregledati i rezervirati hotelsku sobu.
+
+### 2.2 Namjena dokumenta
+Ovaj dokument namjenjen je razradi svake od funkcionalnosti koje su prethodno navedene i koje aplikacija u svom radu mora zadovoljavati. Ovim dokumentom obuhvatit ćemo sve važne djelove koji se odnosne na funkcionalnost aplikacije kako bi kasnije bio koristan osobama koji će nastaviti razvoj programskog proizvoda (programerima, dizajnerima, itd.)
+
+### 2.3 Opseg projekta
+Ovaj programski proizvod sadržavat će sustav za upravljanje rezervacijama hotelskih soba. Sustav je osmišljen kako bi se olakšala komunikacija između zaposlenika i gosta. Sustav će koristiti centraliziranu, relacijsku bazu podataka. Nadamo se da će ovo user-friendly korisničko sučelje omogućiti korisnicima u svega nekoliko jednostavnih koraka pregled i rezervaciju hotelskih soba.
+
+### 2.4 Pohrana podataka aplikacije
+Kao što smo prethodno naveli da će sustav koristiti centraliziranu, relacijsku bazu podataka, u ovom odjeljku će biti prikazano koji podaci će sačinjavati bazu podataka. 
+
+> Detalji o sobama :
+
+Svaka od soba koja je prethodno dodana u sustav imat će definiranu Veličinu, Kapacitet, Sadržaja sobe, Sadržaj kupaonice, Napomene, Status, Parkiralište i Sliku.  
+
+> Detalji o zaposlenicima :
+
+Svaki od zaposlenika bit će evidentiran u bazi podataka. Identifikacijski podaci koji će opisivati svakog zaposlenika su: Ime, Prezime, OIB, Datum rođenja, Email adresa, Adresa, Korisničko ime, Slika profila [opcionalno].
+
+> Detalji o gostima :
+
+Svaki gost bit će evidentiran u bazi podataka nakon što unese svoje podatke pri rezervaciji. Identifikacijski podaci koji će opisivati svakog gosta su: Ime, Prezime, OIB, Email adresa, Adresa, Korisničko ime, Državljanstvo, Nalaz COVID-19 testa, Datum rođenja.
+
+> Detalji o rezervacijama :
+
+Svaka od rezervacija bit će zabilježena u bazu podataka kako bi kasnije mogla biti korištena prilikom raznih evidencija (izvještaji, popis rezervacija pojedinog korisnika). Podaci koji će biti evidentirani za svaku rezervaciju su: Identifikacijski broj, Broj sobe, Datum rezervacije, Datum dolaska, Datum odlaska, Gost, Plaćeno.
+
+> Detalji o recenzijama :
+
+Svaka od recenzija bit će zabilježena u bazu podataka kako bi kasnije mogla biti korištena prilikom raznih evidencija. Podaci koji će biti evidentirani za svaku recenziju su: Identifikacijski broj, Broj sobe, Datum recenzije, Vrijeme recenzije, Gost, Opis.
+
+> Detalji o prijavama kvara :
+
+Svaka prijava kvara bit će zabilježena u bazu podataka kako bi kasnije mogla biti korištena prilikom raznih evidencija. Podaci koji će biti evidentirani za svaku prijavu kvara su: Identifikacijski broj, Broj sobe, Datum prijave kvara, Vrijeme prijave kvara, Gost, Opis.
+
+
+
