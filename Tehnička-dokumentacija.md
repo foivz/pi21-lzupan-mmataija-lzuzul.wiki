@@ -56,29 +56,29 @@ Kao što smo prethodno naveli da će sustav koristiti centraliziranu, relacijsku
 
 Svaka od soba koja je prethodno dodana u sustav imat će definiranu Veličinu, Kapacitet, Sadržaja sobe, Sadržaj kupaonice, Napomene, Status, Parkiralište i Sliku.  
 
-> Detalji o zaposlenicima :
+>Detalji o zaposlenicima :
 
 Svaki od zaposlenika bit će evidentiran u bazi podataka. Identifikacijski podaci koji će opisivati svakog zaposlenika su: Ime, Prezime, OIB, Datum rođenja, Email adresa, Adresa, Korisničko ime, Slika profila [opcionalno].
 
-> Detalji o gostima :
+>Detalji o gostima :
 
 Svaki gost bit će evidentiran u bazi podataka nakon što unese svoje podatke pri rezervaciji. Identifikacijski podaci koji će opisivati svakog gosta su: Ime, Prezime, OIB, Email adresa, Adresa, Korisničko ime, Državljanstvo, Nalaz COVID-19 testa, Datum rođenja.
 
-> Detalji o rezervacijama :
+>Detalji o rezervacijama :
 
 Svaka od rezervacija bit će zabilježena u bazu podataka kako bi kasnije mogla biti korištena prilikom raznih evidencija (izvještaji, popis rezervacija pojedinog korisnika). Podaci koji će biti evidentirani za svaku rezervaciju su: Identifikacijski broj, Broj sobe, Datum rezervacije, Datum dolaska, Datum odlaska, Gost, Plaćeno.
 
-> Detalji o recenzijama :
+>Detalji o recenzijama :
 
 Svaka od recenzija bit će zabilježena u bazu podataka kako bi kasnije mogla biti korištena prilikom raznih evidencija. Podaci koji će biti evidentirani za svaku recenziju su: Identifikacijski broj, Broj sobe, Datum recenzije, Vrijeme recenzije, Gost, Opis.
 
-> Detalji o prijavama kvara :
+>Detalji o prijavama kvara :
 
 Svaka prijava kvara bit će zabilježena u bazu podataka kako bi kasnije mogla biti korištena prilikom raznih evidencija. Podaci koji će biti evidentirani za svaku prijavu kvara su: Identifikacijski broj, Broj sobe, Datum prijave kvara, Vrijeme prijave kvara, Gost, Opis.
 
 ### 2.5 Arhitektura sustava
 
-Dizajn i unutarnja logika komponenata bit će prikazana od visoke razine apstrakcije prema nižoj razini apstrakcije. Na sljedećoj slici prikazan je dijagram visoke razine apstrakcije čija je namjena prikaz arhitekture zahtjevanog sustava. //
+Dizajn i unutarnja logika komponenata bit će prikazana od visoke razine apstrakcije prema nižoj razini apstrakcije. Na sljedećoj slici prikazan je dijagram visoke razine apstrakcije čija je namjena prikaz arhitekturu zahtjevanog sustava. Korisnik putem računala pristupa aplikaciji za rezervaciju soba u hotelu koja koristi MS SQL Server i Web servise. Preduvjet je uspostavljena stabilna internetska veza.
 
 ![Arhitektura sustava](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/ArhitekturaSustava.vpd.png?raw=true)
 
@@ -90,9 +90,13 @@ Na temelju funkcionalnih zahtjeva navedenih u _Specifikaciji korisničkih zahtje
 
 U nastavku će biti prikazan i opisan slučaj korištenja sustava od strane učesnika u ulozi gosta.
 
-Učesnik _gost_ aktiviranjem slučaja korištenja _Rezervacija sobe_ 
+Dijagram prikazuje slučajeve korištenja _gosta_. Prva mogućnost koju gost ima je pregled sobe. Pri pregledu sobe može vidjeti detalje sobe. Druga mogućnosti koju ima je rezervacija sobe. Pri rezervaciji sobe ima mogućnost postavljanja upita. Treća mogućnost koju ima je boravak u sobi. Za vrijeme boravka u sobi može prijaviti eventualne kvarove te po prestanku boravka u sobi ima mogućnost ostaviti recenziju.
 
 
 ![Gost korištenje aplikacije](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/GostKori%C5%A1tenjeAplikacije.png?raw=true)
+
+![Zaposlenik korištenje aplikacije](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/ZaposlenikKori%C5%A1tenjeAplikacije.png?raw=true)
+
+![Administrator korištenje aplikacije](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/AdministratorKori%C5%A1tenjeAplikacije.png?raw=true)
 
 
