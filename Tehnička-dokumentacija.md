@@ -85,6 +85,12 @@ Dizajn i unutarnja logika komponenata bit će prikazana od visoke razine apstrak
 Na temelju funkcionalnih zahtjeva navedenih u _Specifikaciji korisničkih zahtjeva_ za svaku od uloga u aplikaciji izrađeni su dijagrami slučajeva.
 
 **2.6.1 Korištenje aplikacije - gost**
+
 U nastavku će biti prikazan i opisan slučaj korištenja sustava od strane učesnika u ulozi gosta.
+
+Učesnik _gost_ aktiviranjem slučaja korištenja _Rezervacija sobe_ 
+
+
+![Gost korištenje aplikacije](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/GostKori%C5%A1tenjeAplikacije.png?raw=true)
 
 
