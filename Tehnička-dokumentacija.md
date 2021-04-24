@@ -95,7 +95,15 @@ Dijagram prikazuje slučajeve korištenja _gosta_. Prva mogućnost koju gost ima
 
 ![Gost korištenje aplikacije](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/GostKori%C5%A1tenjeAplikacije.png?raw=true)
 
+**2.6.2 Korištenje aplikacije - zaposlenik**
+
+Dijagram prikazuje slučaje korištenja _zaposlenika_. Prva mogućnost koju zaposlenik ima je prijava u sustav sa svojim korisničkim imenom i lozinkom. Druga mogućnost je prijava gosta pri čemu također dobiva informacije o upitima koje je gost postavio prilikom rezervacije sobe. Treća mogućnost je odjava gosta po napuštanju hotela. Četvrta mogućnost je prihvaćanje ili odbijanje zahtjeva za rezervaciju kojeg je uputio gost. Peta mogućnost koju zaposlenik ima je pregled soba. Pri pregledu soba zaposlenik dobiva obavijesti o revemzijama, upitima, prijavama kvaroba te željenim rezervacijama. Na temelju zaprimljenih obavijesti može kreirati izvješća u obliku PDF-a. Također, zaposlenik nasljeđuje sve mogućnosti koje ima gost.
+
 ![Zaposlenik korištenje aplikacije](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/ZaposlenikKori%C5%A1tenjeAplikacije.png?raw=true)
+
+**2.6.3 Korištenje aplikacije - administrator**
+
+Dijagram prikazuje slučaje korištenja _administratora_. Prva mogućnost koju administrator ima je prijava u sustav sa svojim korisničkim imenom i lozinkom. Druga mogućnost je pregled zaposlenika. Pri pregledu zaposlenika ima mogućnost dodavanja i brisanja zaposlenika u slučaju zapošljavanja novih, odnosno otpuštanja starih. Treća mogućnost koju administrator ima je pregled soba. Pri pregledu soba može dodavati nove sobe ukoliko se kapacitet hotela poveća ili brisati sobe ukoliko se one prenamijene. Također može uređivati i ažurirati već kreirane sobe. Također, administrator nasljeđuje sve mogućnosti koje imaju zaposlenik i gost.
 
 ![Administrator korištenje aplikacije](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/AdministratorKori%C5%A1tenjeAplikacije.png?raw=true)
 
