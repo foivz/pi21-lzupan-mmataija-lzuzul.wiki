@@ -76,5 +76,15 @@ Svaka od recenzija bit će zabilježena u bazu podataka kako bi kasnije mogla bi
 
 Svaka prijava kvara bit će zabilježena u bazu podataka kako bi kasnije mogla biti korištena prilikom raznih evidencija. Podaci koji će biti evidentirani za svaku prijavu kvara su: Identifikacijski broj, Broj sobe, Datum prijave kvara, Vrijeme prijave kvara, Gost, Opis.
 
+### 2.5 Arhitektura sustava
+
+Dizajn i unutarnja logika komponenata bit će prikazana od visoke razine apstrakcije prema nižoj razini apstrakcije. Na sljedećoj slici prikazan je dijagram visoke razine apstrakcije čija je namjena prikaz arhitekture zahtjevanog sustava. //
+
+### 2.6 Korištenje aplikacije
+
+Na temelju funkcionalnih zahtjeva navedenih u _Specifikaciji korisničkih zahtjeva_ za svaku od uloga u aplikaciji izrađeni su dijagrami slučajeva.
+
+**2.6.1 Korištenje aplikacije - gost**
+U nastavku će biti prikazan i opisan slučaj korištenja sustava od strane učesnika u ulozi gosta.
 
 
