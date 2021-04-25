@@ -34,4 +34,4 @@ Na slici ispod nalazi se _Task cost overview_ iz kojeg se vidi da troškovi proj
 ![TaskCostOverview](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/TaskCostOverview.PNG?raw=true)
 
 ## Ponuda
-[Ponuda](file:///C:/Users/Lucija/Desktop/pi_projekt_sa_martom_lorenom/Ponuda.pdf)
+
