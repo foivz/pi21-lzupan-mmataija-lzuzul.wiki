@@ -35,3 +35,4 @@ Na slici ispod nalazi se _Task cost overview_ iz kojeg se vidi da troškovi proj
 
 ## Ponuda
 
+[Na ovom linku dostupna je ponuda:](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/Ponuda.pdf)
