@@ -27,3 +27,9 @@ Pomoću alata MS Project Professional 2019 generirane su cijene svake pojedine f
 
 ![Cijena projekta](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/CijenaProjekta.PNG?raw=true)
 
+## Troškovi
+
+Na slici ispod nalazi se _Task cost overview_ iz kojeg se vidi da troškovi projekti iznose 57,420.00 kn.
+![TaskCostOverview](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/TaskCostOverview.PNG?raw=true)
+
+
