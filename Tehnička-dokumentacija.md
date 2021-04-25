@@ -90,20 +90,20 @@ Na temelju funkcionalnih zahtjeva navedenih u _Specifikaciji korisničkih zahtje
 
 U nastavku će biti prikazan i opisan slučaj korištenja sustava od strane učesnika u ulozi gosta.
 
-Dijagram prikazuje slučajeve korištenja _gosta_. Prva mogućnost koju gost ima je pregled sobe. Pri pregledu sobe može vidjeti detalje sobe. Druga mogućnosti koju ima je rezervacija sobe. Pri rezervaciji sobe ima mogućnost postavljanja upita. Treća mogućnost koju ima je boravak u sobi. Za vrijeme boravka u sobi može prijaviti eventualne kvarove te po prestanku boravka u sobi ima mogućnost ostaviti recenziju.
+Dijagram prikazuje slučajeve korištenja _gosta_. Prva mogućnost koju gost ima je pregled sobe. Pri pregledu sobe može vidjeti detalje sobe. Druga mogućnosti koju ima je rezervacija sobe. Pri rezervaciji sobe ima mogućnost postavljanja upita. Treća mogućnost koju ima je boravak u sobi. Za vrijeme boravka u sobi može prijaviti eventualne kvarove te po prestanku boravka u sobi ima mogućnost ostaviti recenziju. Podaci koje gost unese spremaju se u bazu podataka. 
 
 
 ![Gost korištenje aplikacije](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/Korisnik.PNG?raw=true)
 
 **2.6.2 Korištenje aplikacije - zaposlenik**
 
-Dijagram prikazuje slučaje korištenja _zaposlenika_. Prva mogućnost koju zaposlenik ima je prijava u sustav sa svojim korisničkim imenom i lozinkom. Druga mogućnost je prijava gosta pri čemu također dobiva informacije o upitima koje je gost postavio prilikom rezervacije sobe te unosi podatke o gostu u sustav. Treća mogućnost je odjava gosta po napuštanju hotela. Četvrta mogućnost je prihvaćanje ili odbijanje zahtjeva za rezervaciju kojeg je uputio gost. Peta mogućnost koju zaposlenik ima je pregled soba. Pri pregledu soba zaposlenik dobiva obavijesti o revemzijama, upitima, prijavama kvaroba te željenim rezervacijama. Na temelju zaprimljenih obavijesti može kreirati izvješća u obliku PDF-a. Također, zaposlenik nasljeđuje sve mogućnosti koje ima gost.
+Dijagram prikazuje slučaje korištenja _zaposlenika_. Prva mogućnost koju zaposlenik ima je prijava u sustav sa svojim korisničkim imenom i lozinkom. Druga mogućnost je prijava gosta pri čemu također dobiva informacije o upitima koje je gost postavio prilikom rezervacije sobe te unosi podatke o gostu u sustav. Treća mogućnost je odjava gosta po napuštanju hotela. Četvrta mogućnost je prihvaćanje ili odbijanje zahtjeva za rezervaciju kojeg je uputio gost. Peta mogućnost koju zaposlenik ima je pregled soba. Pri pregledu soba zaposlenik dobiva obavijesti o revemzijama, upitima, prijavama kvaroba te željenim rezervacijama. Na temelju zaprimljenih obavijesti može kreirati izvješća u obliku PDF-a. Također, zaposlenik nasljeđuje sve mogućnosti koje ima gost. Zaposlenik podatke o sobama pregledava iz baze podataka.
 
 ![Zaposlenik korištenje aplikacije](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/Zaposlenik.PNG?raw=true)
 
 **2.6.3 Korištenje aplikacije - administrator**
 
-Dijagram prikazuje slučaje korištenja _administratora_. Prva mogućnost koju administrator ima je prijava u sustav sa svojim korisničkim imenom i lozinkom. Druga mogućnost je pregled zaposlenika. Pri pregledu zaposlenika ima mogućnost dodavanja i brisanja zaposlenika u slučaju zapošljavanja novih, odnosno otpuštanja starih. Treća mogućnost koju administrator ima je pregled soba. Pri pregledu soba može dodavati nove sobe ukoliko se kapacitet hotela poveća ili brisati sobe ukoliko se one prenamijene. Također može uređivati i ažurirati već kreirane sobe. Također, administrator nasljeđuje sve mogućnosti koje imaju zaposlenik i gost.
+Dijagram prikazuje slučaje korištenja _administratora_. Prva mogućnost koju administrator ima je prijava u sustav sa svojim korisničkim imenom i lozinkom. Druga mogućnost je pregled zaposlenika. Pri pregledu zaposlenika ima mogućnost dodavanja i brisanja zaposlenika u slučaju zapošljavanja novih, odnosno otpuštanja starih. Treća mogućnost koju administrator ima je pregled soba. Pri pregledu soba može dodavati nove sobe ukoliko se kapacitet hotela poveća ili brisati sobe ukoliko se one prenamijene. Također može uređivati i ažurirati već kreirane sobe. Također, administrator nasljeđuje sve mogućnosti koje imaju zaposlenik i gost. Podaci o zaposlenicima i podaci o sobama koje administrator pregledava/kreira i ažurira spremaju se u bazu podataka.
 
 ![Administrator korištenje aplikacije](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/AdministratorKori%C5%A1tenjeAplikacije.png?raw=true)
 
