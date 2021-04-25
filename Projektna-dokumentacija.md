@@ -22,3 +22,4 @@ Po završetku kreiranja liste poslova i dodjeljivanja resursa generiran je ganto
 
 ***
 ## Proračun projekta
+
