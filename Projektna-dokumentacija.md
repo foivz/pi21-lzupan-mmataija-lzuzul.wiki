@@ -23,3 +23,7 @@ Po završetku kreiranja liste poslova i dodjeljivanja resursa generiran je ganto
 ***
 ## Proračun projekta
 
+Pomoću alata MS Project Professional 2019 generirane su cijene svake pojedine faze izrade programskog proizvoda. Prikazane cijene su cijene koštanja izrade projekata ukupno za tri ljudska resursa i to po cijeni od 60 kn po satu. Konačna cijena programskog proizvoda je 57,420.00 kn. Detaljan prikaz izračuna nalazi se na slici:
+
+![Cijena projekta](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/CijenaProjekta.PNG?raw=true)
+
