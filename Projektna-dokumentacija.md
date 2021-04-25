@@ -19,3 +19,6 @@ Detaljan prikaz pojedine faze projekta kroz aktivnosti karakteristične za pojed
 Po završetku kreiranja liste poslova i dodjeljivanja resursa generiran je gantogram prikazan u nastavku.
 
 ![Gantogram](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/Gantogram.PNG?raw=true)
+
+***
+## Proračun projekta
