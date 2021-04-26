@@ -58,7 +58,7 @@ Svaka od soba koja je prethodno dodana u sustav imat će definiranu Veličinu, K
 
 >Detalji o zaposlenicima :
 
-Svaki od zaposlenika bit će evidentiran u bazi podataka. Identifikacijski podaci koji će opisivati svakog zaposlenika su: Ime, Prezime, OIB, Datum rođenja, Email adresa, Adresa, Korisničko ime, Slika profila [opcionalno].
+Svaki od zaposlenika bit će evidentiran u bazi podataka. Identifikacijski podaci koji će opisivati svakog zaposlenika su: Ime, Prezime, OIB, Datum rođenja, Email adresa, Adresa, Korisničko ime, Slika profila [opcionalno], IBAN.
 
 >Detalji o gostima :
 
