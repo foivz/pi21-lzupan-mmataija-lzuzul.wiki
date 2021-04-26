@@ -58,23 +58,23 @@ Svaka od soba koja je prethodno dodana u sustav imat će definiranu Veličinu, K
 
 >Detalji o zaposlenicima :
 
-Svaki od zaposlenika bit će evidentiran u bazi podataka. Identifikacijski podaci koji će opisivati svakog zaposlenika su: Ime, Prezime, OIB, Datum rođenja, Email adresa, Adresa, Korisničko ime, Slika profila [opcionalno], IBAN.
+Svaki od zaposlenika bit će evidentiran u bazi podataka. Identifikacijski podaci koji će opisivati svakog zaposlenika su: Ime, Prezime, OIB, Datum rođenja, Email adresa, Adresa, Korisničko ime, Slika profila [opcionalno], IBAN, Telefon.
 
 >Detalji o gostima :
 
-Svaki gost bit će evidentiran u bazi podataka nakon što unese svoje podatke pri rezervaciji. Identifikacijski podaci koji će opisivati svakog gosta su: Ime, Prezime, OIB, Email adresa, Adresa, Korisničko ime, Državljanstvo, Nalaz COVID-19 testa, Datum rođenja.
+Svaki gost bit će evidentiran u bazi podataka nakon što unese svoje podatke pri rezervaciji. Identifikacijski podaci koji će opisivati svakog gosta su: Ime, Prezime, OIB, Email adresa, Adresa, Državljanstvo, Nalaz COVID-19 testa, Datum rođenja, Telefon, IBAN.
 
 >Detalji o rezervacijama :
 
-Svaka od rezervacija bit će zabilježena u bazu podataka kako bi kasnije mogla biti korištena prilikom raznih evidencija (izvještaji, popis rezervacija pojedinog korisnika). Podaci koji će biti evidentirani za svaku rezervaciju su: Identifikacijski broj, Broj sobe, Datum rezervacije, Datum dolaska, Datum odlaska, Gost, Plaćeno.
+Svaka od rezervacija bit će zabilježena u bazu podataka kako bi kasnije mogla biti korištena prilikom raznih evidencija (izvještaji, popis rezervacija pojedinog korisnika). Podaci koji će biti evidentirani za svaku rezervaciju su: Identifikacijski broj, Broj sobe, Datum rezervacije, Datum dolaska, Datum odlaska, Gost, Plaćeno, Cijena.
 
 >Detalji o recenzijama :
 
-Svaka od recenzija bit će zabilježena u bazu podataka kako bi kasnije mogla biti korištena prilikom raznih evidencija. Podaci koji će biti evidentirani za svaku recenziju su: Identifikacijski broj, Broj sobe, Datum recenzije, Vrijeme recenzije, Gost, Opis.
+Svaka od recenzija bit će zabilježena u bazu podataka kako bi kasnije mogla biti korištena prilikom raznih evidencija. Podaci koji će biti evidentirani za svaku recenziju su: Identifikacijski broj, Broj sobe, Datum recenzije, Vrijeme recenzije, Gost, Ocjena, Opis.
 
 >Detalji o prijavama kvara :
 
-Svaka prijava kvara bit će zabilježena u bazu podataka kako bi kasnije mogla biti korištena prilikom raznih evidencija. Podaci koji će biti evidentirani za svaku prijavu kvara su: Identifikacijski broj, Broj sobe, Datum prijave kvara, Vrijeme prijave kvara, Gost, Opis.
+Svaka prijava kvara bit će zabilježena u bazu podataka kako bi kasnije mogla biti korištena prilikom raznih evidencija. Podaci koji će biti evidentirani za svaku prijavu kvara su: Identifikacijski broj, Broj sobe, Datum prijave kvara, Vrijeme prijave kvara, Gost, Opis, Popravljeno.
 
 ### 2.5 Arhitektura sustava
 
