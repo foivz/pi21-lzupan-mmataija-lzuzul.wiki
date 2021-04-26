@@ -134,4 +134,10 @@ Na ERA modelu prikazane su četiri bijele tablice koje su osnovne tablice za fun
 
 ![Zaposlenik-kreiranje kvara](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/era_model_kreiranje_izvjesca.png?raw=true)
 
+### 2.7.3 ERA model (Gost-rezerviranje sobe)
+
+Na ERA modelu prikazane su četiri bijele tablice koje su osnovne tablice za funkcionalnost rezervacije sobe koju ima gost. To su tablice: Gost, Rezervacija, Soba i Hotel . Tablice označene ljubičastom bojom su pomoćne tablice bez kojih ERA model ne bi bio smislen. Te tablice su: Zaposlenik i Tip zaposlenika. Tablica Rezervacija potrebna nam je jer je povezana s tablicom Soba, dok je Soba povezana s Hotelom. Hotel je povezan sa Zaposlenikom. Tablica Tip zaposlenika potrebna nam je da bismo znali o kojem je zaposleniku riječ. Tablica Gost povezana je s Rezervacijom jer Gost može rezervirati Sobu. 
+
+![Gost_rezervacija]( https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/era_model_rezervacije.png?raw=true)
+
 
