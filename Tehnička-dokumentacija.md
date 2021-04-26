@@ -140,4 +140,10 @@ Na ERA modelu prikazane su četiri bijele tablice koje su osnovne tablice za fun
 
 ![Gost_rezervacija]( https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/era_model_rezervacije.png?raw=true)
 
+### 2.7.4 ERA model (Zaposlenik-popravljanje kvara)
+
+Na ERA modelu prikazane su četiri bijele tablice koje su osnovne tablice za funkcionalnost popravljanja kvara koju ima zaposlenik. To su tablice: Gost, Prijava kvara, Popravio kvar i Zaposlenik. Tablice označene ljubičastom bojom su pomoćne tablice bez kojih ERA model ne bi bio smislen. Te tablice su: Rezervacija, Soba, Hotel i Tip zaposlenika. Tablica Rezervacija potrebna nam je jer je povezana s tablicom Soba, dok je Soba povezana s Hotelom. Hotel je povezan sa Zaposlenikom. Tablica Tip zaposlenika potrebna nam je da bismo znali o kojem je zaposleniku riječ. Tablica Gost povezana je s Rezervacijom jer Gost može rezervirati Sobu. Gost je, također, povezan s tablicom Prijava kvara kako bi mogao prijaviti kvar. Zaposlenik popravlja kvar pomoću tablice Popravio kvar, dok mora postojati veza između tablica Popravi kvar i Prijava kvara kako bi bilo vidljivo o kojoj je sobi riječ. 
+
+![Zaposlenici _popravak_kvara]( https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/era_model_zaposlenik_popravak_kvara.png?raw=true)
+
 
