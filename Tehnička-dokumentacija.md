@@ -113,4 +113,13 @@ Dijagram prikazuje zajedničke slučajeve korištenja svih korisnika, odnosno ad
 
 ![Zajednički slučaj korištenja](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/Administrator.PNG?raw=true)
 
+## 2.7 ERA model
+
+U nastavku je prikazan ERA model za "Hotel Reservation" napravljen u draw.io.
+
+
+
+Ovaj ERA model sastoji se od 11 tablica, a to su: Gost, Recenzija, Rezervacija, Soba, Upit, Izvješća, Prijava kvara, Popravio kvar, Zaposlenik, Tip zaposlenika i Hotel. Tablica Zaposlenik sastoji se od osnovnih informacija koje opisuju samog zaposlenika: OIB_zaposlenika, ime, prezime, IBAN, datum_rodjenja, e-mail, adresa, korisnicko_ime, slika_profila i telefon. Zaposlenik može raditi u samo jednom hotelu. Tablica Hotel se sastoji od ovih atributa: OIB_hotel, IBAN, naziv_hotela, telefon, adresa, e-mail i kapacitet. U hotelu radi najmanje jedan zaposlenik, odnosno može sadržavati više zaposlenika. Tablica Izvješća sadrži: id_izvjesce
+
+
 
