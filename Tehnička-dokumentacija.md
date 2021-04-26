@@ -105,7 +105,7 @@ Dijagram prikazuje slučaje korištenja _zaposlenika_. Prva mogućnost koju zapo
 
 Dijagram prikazuje slučaje korištenja _administratora_. Prva mogućnost koju administrator ima je prijava u sustav sa svojim korisničkim imenom i lozinkom. Druga mogućnost je pregled zaposlenika. Pri pregledu zaposlenika ima mogućnost dodavanja i brisanja zaposlenika u slučaju zapošljavanja novih, odnosno otpuštanja starih. Treća mogućnost koju administrator ima je pregled soba. Pri pregledu soba može dodavati nove sobe ukoliko se kapacitet hotela poveća ili brisati sobe ukoliko se one prenamijene. Također može uređivati i ažurirati već kreirane sobe. Također, administrator nasljeđuje sve mogućnosti koje imaju zaposlenik i gost. Podaci o zaposlenicima i podaci o sobama koje administrator pregledava/kreira i ažurira spremaju se u bazu podataka.
 
-![Administrator korištenje aplikacije](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/AdministratorKori%C5%A1tenjeAplikacije.png?raw=true)
+![Administrator korištenje aplikacije](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/Administrator.PNG?raw=true)
 
 **2.6.4 Korištenje aplikacije - zajednički slučaj**
 
