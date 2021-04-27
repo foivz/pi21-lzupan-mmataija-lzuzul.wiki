@@ -122,8 +122,11 @@ Dijagram prikazuje zajedničke slučajeve korištenja svih korisnika, odnosno ad
 ![Dodavanje/pregled hotela](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/dodavanje_i_pregled_hotela.vpd.png?raw=true)
 
 **Forma - Dodavanje hotela**
+![DodavanjeHotela](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/DodavanjeHotela.PNG?raw=true)
 
 **Forma - Pregled hotela**
+
+![PregledHotela]( https://raw.githubusercontent.com/foivz/pi21-lzupan-mmataija-lzuzul/master/PopisHotela.PNG)
 
 **Dijagram aktivnosti - Dodavanje/pregled hotela**
 
@@ -140,6 +143,8 @@ Dijagram prikazuje zajedničke slučajeve korištenja svih korisnika, odnosno ad
 
 **Forma - Pregled sobe**
 
+![PregledSoba](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/PregledSoba.PNG?raw=true)
+
 **Dijagram aktivnosti - Dodavanje/pregled/brisanje/azuriranje/rezervacija sobe**
 
 **Dijagram slijeda - Dodavanje/pregled/brisanje/azuriranje/rezervacija sobe**
@@ -152,6 +157,8 @@ Dijagram prikazuje zajedničke slučajeve korištenja svih korisnika, odnosno ad
 
 **Forma - Prijava**
 
+![PrijavaForma](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/Prijava.PNG?raw=true)
+
 **Dijagram aktivnosti - Prijava**
 
 **Dijagram slijeda - Prijava**
@@ -161,8 +168,6 @@ Dijagram prikazuje zajedničke slučajeve korištenja svih korisnika, odnosno ad
 **Dijagram klasa - Prikaz izvješća**
 
 ![Prikaz izvješća](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/PrikazIzvjesca.vpd.png?raw=true)
-
-**Forma - Prikaz izvješća**
 
 **Dijagram aktivnosti - Prikaz izvješća**
 
@@ -176,6 +181,8 @@ Dijagram prikazuje zajedničke slučajeve korištenja svih korisnika, odnosno ad
 
 **Forma - Rezervacija sobe**
 
+![RezervacijaSobeForma](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/RezervirajSobu.PNG?raw=true)
+
 **Dijagram aktivnosti - Rezervacija sobe**
 
 **Dijagram slijeda - Rezervacija sobe**
@@ -188,6 +195,8 @@ Dijagram prikazuje zajedničke slučajeve korištenja svih korisnika, odnosno ad
 
 **Forma - Postavljanje upita**
 
+![PostaviUpitForma](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/PostaviUpit.PNG?raw=true)
+
 **Dijagram aktivnosti - Postavljanje upita**
 
 **Dijagram slijeda - Postavljanje upita**
@@ -199,6 +208,8 @@ Dijagram prikazuje zajedničke slučajeve korištenja svih korisnika, odnosno ad
 ![Upravljanje korisničkim računom](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/WhatsApp%20Image%202021-04-27%20at%2012.14.58.jpeg?raw=true)
 
 **Forma - Upravljanje korisničkim računom**
+
+![IzmjenaPodatakaTijekomUpravljanjaRacunomForma](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/IzmjenaPodatakaZaposlenika.PNG?raw=true)
 
 **Dijagram aktivnosti - Upravljanje korisničkim računom**
 
