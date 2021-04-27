@@ -159,6 +159,14 @@ Dijagram prikazuje zajedničke slučajeve korištenja svih korisnika, odnosno ad
 
 ![PrijavaForma](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/Prijava.PNG?raw=true)
 
+**Forma - Zaboravljena lozinka**
+
+![ZaboravljenaLozinkaForma](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/ZaboravljenaLozinka.PNG?raw=true)
+
+**Forma - Dodavanje zaposlenika**
+
+![DodavanjeZaposlenikaForma](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/DodavanjeZaposlenika.PNG?raw=truehttps://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/DodavanjeZaposlenikahttps://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/DodavanjeZaposlenika.PNG?raw=true.PNG?raw=true)
+
 **Dijagram aktivnosti - Prijava**
 
 **Dijagram slijeda - Prijava**
@@ -182,6 +190,10 @@ Dijagram prikazuje zajedničke slučajeve korištenja svih korisnika, odnosno ad
 **Forma - Rezervacija sobe**
 
 ![RezervacijaSobeForma](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/RezervirajSobu.PNG?raw=true)
+
+**Forma - Unos osobnih podataka **
+
+![UnosOsobnihPodataka]( https://github.com/foivz/pi21-lzupan-m https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/UnosOsobnihPodataka.PNG?raw=truemataija-lzuzul/blob/master/UnosOsobnihPodataka.PNG?raw=true)
 
 **Dijagram aktivnosti - Rezervacija sobe**
 
