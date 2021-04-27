@@ -113,7 +113,7 @@ Dijagram prikazuje zajedničke slučajeve korištenja svih korisnika, odnosno ad
 
 ![Zajednički slučaj korištenja](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/Administrator.PNG?raw=true)
 
-## 2.7 Detaljna specifikacija
+## 2.7 Detaljna specifikacija 
 
 ### 2.7.1 Dodavanje/pregled hotela
 
@@ -121,11 +121,27 @@ Dijagram prikazuje zajedničke slučajeve korištenja svih korisnika, odnosno ad
 
 ![Dodavanje/pregled hotela](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/dodavanje_i_pregled_hotela.vpd.png?raw=true)
 
-### 2.7.2 Dodavanje/pregled/brisanje/azuriranje/rezervacija hotela
+**Forma - Dodavanje hotela**
 
-**Dijagram klasa - Dodavanje/pregled/brisanje/azuriranje/rezervacija hotela**
+**Forma - Pregled hotela**
 
-![Dodavanje/pregled/brisanje/azuriranje/rezervacija hotela](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/dodavanje_pregled_brisanje_azuriranje_rezervacija%20sobe..vpd.png?raw=true)
+**Dijagram aktivnosti - Dodavanje/pregled hotela**
+
+**Dijagram slijeda - Dodavanje/pregled hotela**
+
+### 2.7.2 Dodavanje/pregled/brisanje/azuriranje/rezervacija sobe
+
+**Dijagram klasa - Dodavanje/pregled/brisanje/azuriranje/rezervacija sobe**
+
+![Dodavanje/pregled/brisanje/azuriranje/rezervacija sobe](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/dodavanje_pregled_brisanje_azuriranje_rezervacija%20sobe..vpd.png?raw=true)
+
+**Forma - Dodavanje sobe**
+
+**Forma - Pregled sobe**
+
+**Dijagram aktivnosti - Dodavanje/pregled/brisanje/azuriranje/rezervacija sobe**
+
+**Dijagram slijeda - Dodavanje/pregled/brisanje/azuriranje/rezervacija sobe**
 
 ### 2.7.3 Prijava
 
@@ -133,26 +149,59 @@ Dijagram prikazuje zajedničke slučajeve korištenja svih korisnika, odnosno ad
 
 ![Prijava](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/Prijava.vpd.png?raw=true)
 
+**Forma - Prijava**
+
+**Dijagram aktivnosti - Prijava**
+
+**Dijagram slijeda - Prijava**
+
 ### 2.7.4 Prikaz izvješća
 
 **Dijagram klasa - Prikaz izvješća**
 
 ![Prikaz izvješća](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/PrikazIzvjesca.vpd.png?raw=true)
 
+**Forma - Prikaz izvješća**
+
+**Dijagram aktivnosti - Prikaz izvješća**
+
+**Dijagram slijeda - Prikaz izvješća**
+
 ### 2.7.5 Rezervacija sobe
 
 **Dijagram klasa - Rezervacija sobe**
+
 ![Rezervacija sobe](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/rezervacijaSobe.vpd.png?raw=true)
+
+**Forma - Rezervacija sobe**
+
+**Dijagram aktivnosti - Rezervacija sobe**
+
+**Dijagram slijeda - Rezervacija sobe**
 
 ### 2.7.6 Postavljanje upita
 
 **Dijagram klasa - Postavljanje upita**
+
 ![Postavljanje upita](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/upiti.png?raw=true)
+
+**Forma - Postavljanje upita**
+
+**Dijagram aktivnosti - Postavljanje upita**
+
+**Dijagram slijeda - Postavljanje upita**
 
 ### 2.7.7 Upravljanje korisničkim računom
 
 **Dijagram klasa - Upravljanje korisničkim računom**
+
 ![Upravljanje korisničkim računom](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/WhatsApp%20Image%202021-04-27%20at%2012.14.58.jpeg?raw=true)
+
+**Forma - Upravljanje korisničkim računom**
+
+**Dijagram aktivnosti - Upravljanje korisničkim računom**
+
+**Dijagram slijeda - Upravljanje korisničkim računom**
 
 
 ## 2.8 ERA model
