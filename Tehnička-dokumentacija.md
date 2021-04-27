@@ -99,7 +99,7 @@ Dijagram prikazuje slučajeve korištenja _gosta_. Prva mogućnost koju gost ima
 
 Dijagram prikazuje slučaje korištenja _zaposlenika_. Prva mogućnost koju zaposlenik ima je prijava u sustav sa svojim korisničkim imenom i lozinkom. Druga mogućnost je prijava gosta pri čemu također dobiva informacije o upitima koje je gost postavio prilikom rezervacije sobe te unosi podatke o gostu u sustav. Treća mogućnost je odjava gosta po napuštanju hotela. Četvrta mogućnost je prihvaćanje ili odbijanje zahtjeva za rezervaciju kojeg je uputio gost. Peta mogućnost koju zaposlenik ima je pregled soba. Pri pregledu soba zaposlenik dobiva obavijesti o revemzijama, upitima, prijavama kvaroba te željenim rezervacijama. Na temelju zaprimljenih obavijesti može kreirati izvješća u obliku PDF-a. Također, zaposlenik nasljeđuje sve mogućnosti koje ima gost. Zaposlenik podatke o sobama pregledava iz baze podataka.
 
-![Zaposlenik korištenje aplikacije](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/Zaposlenik.PNG?raw=true)
+![Zaposlenik korištenje aplikacije](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/Screenshot_1.png?raw=true)
 
 **2.6.3 Korištenje aplikacije - administrator**
 
