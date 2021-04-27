@@ -136,6 +136,7 @@ Dijagram prikazuje zajedničke slučajeve korištenja svih korisnika, odnosno ad
 ![Dodavanje/pregled/brisanje/azuriranje/rezervacija sobe](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/dodavanje_pregled_brisanje_azuriranje_rezervacija%20sobe..vpd.png?raw=true)
 
 **Forma - Dodavanje sobe**
+![FormaDodavanjeSobe](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/DodajSobu.PNG?raw=true)
 
 **Forma - Pregled sobe**
 
