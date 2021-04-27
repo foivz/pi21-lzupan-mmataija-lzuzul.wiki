@@ -191,9 +191,9 @@ Dijagram prikazuje zajedničke slučajeve korištenja svih korisnika, odnosno ad
 
 ![RezervacijaSobeForma](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/RezervirajSobu.PNG?raw=true)
 
-**Forma - Unos osobnih podataka **
+**Forma - Unos osobnih podataka**
 
-![UnosOsobnihPodataka]( https://github.com/foivz/pi21-lzupan-m https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/UnosOsobnihPodataka.PNG?raw=truemataija-lzuzul/blob/master/UnosOsobnihPodataka.PNG?raw=true)
+![UnosOsobnihPodataka](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/UnosOsobnihPodataka.PNG?raw=true)
 
 **Dijagram aktivnosti - Rezervacija sobe**
 
