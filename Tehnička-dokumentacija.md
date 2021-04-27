@@ -113,41 +113,45 @@ Dijagram prikazuje zajedničke slučajeve korištenja svih korisnika, odnosno ad
 
 ![Zajednički slučaj korištenja](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/Administrator.PNG?raw=true)
 
-## 2.7 Dijagrami klasa
+## 2.7 Detaljna specifikacija
 
-### 2.7.1
+### 2.7.1 Dodavanje/pregled hotela
 
-**Dodavanje/pregled hotela**
+**Dijagram klasa - Dodavanje/pregled hotela**
+
 ![Dodavanje/pregled hotela](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/dodavanje_i_pregled_hotela.vpd.png?raw=true)
 
-### 2.7.2
+### 2.7.2 Dodavanje/pregled/brisanje/azuriranje/rezervacija hotela
 
-**Dodavanje/pregled/brisanje/azuriranje/rezervacija hotela**
+**Dijagram klasa - Dodavanje/pregled/brisanje/azuriranje/rezervacija hotela**
+
 ![Dodavanje/pregled/brisanje/azuriranje/rezervacija hotela](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/dodavanje_pregled_brisanje_azuriranje_rezervacija%20sobe..vpd.png?raw=true)
 
-### 2.7.3
+### 2.7.3 Prijava
 
-**Prijava**
+**Dijagram klasa - Prijava**
+
 ![Prijava](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/Prijava.vpd.png?raw=true)
 
-### 2.7.4
+### 2.7.4 Prikaz izvješća
 
-**Prikaz izvješća**
+**Dijagram klasa - Prikaz izvješća**
+
 ![Prikaz izvješća](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/PrikazIzvjesca.vpd.png?raw=true)
 
-### 2.7.5
+### 2.7.5 Rezervacija sobe
 
-**Rezervacija sobe**
+**Dijagram klasa - Rezervacija sobe**
 ![Rezervacija sobe](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/rezervacijaSobe.vpd.png?raw=true)
 
-### 2.7.6
+### 2.7.6 Postavljanje upita
 
-**Postavljanje upita**
+**Dijagram klasa - Postavljanje upita**
 ![Postavljanje upita](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/upiti.png?raw=true)
 
-### 2.7.7
+### 2.7.7 Upravljanje korisničkim računom
 
-**Upravljanje korisničkim računom**
+**Dijagram klasa - Upravljanje korisničkim računom**
 ![Upravljanje korisničkim računom](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/WhatsApp%20Image%202021-04-27%20at%2012.14.58.jpeg?raw=true)
 
 
