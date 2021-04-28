@@ -128,9 +128,11 @@ Dijagram prikazuje zajedničke slučajeve korištenja svih korisnika, odnosno ad
 
 ![PregledHotela]( https://raw.githubusercontent.com/foivz/pi21-lzupan-mmataija-lzuzul/master/PopisHotela.PNG)
 
-**Dijagram aktivnosti - Dodavanje/pregled hotela**
+**Dijagram aktivnosti - Dodavanje hotela**
 
-**Dijagram slijeda - Dodavanje/pregled hotela**
+![dodavanje_hotela](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/aktivnost_Dodavanje%20novog%20hotela.png?raw=true)
+
+**Dijagram slijeda - Dodavanje hotela**
 
 ### 2.7.2 Dodavanje/pregled/brisanje/azuriranje/rezervacija sobe
 
