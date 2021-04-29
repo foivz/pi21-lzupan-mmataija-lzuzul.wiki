@@ -265,6 +265,11 @@ Ovaj dijagram aktivnosti prikazuje postavljenje upita. Gost može postavljati up
 
 **Dijagram aktivnosti - Upravljanje korisničkim računom**
 
+![upravljanje korisnickim racunom](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/aktivnost_upravljanje_kor_racuna.png?raw=true)
+
+Ovaj dijagram aktivnosti prikazuje upravljanje korisničkim računom. Otvara se forma korisnički račun te korisnik može birati hoće li mijenjati lozinku ili općenito podatke. Ukoliko odabere promijeni lozinku, otvara se nova forma za postavljanje lozinke te kada upiše novu lozinku i klikne na gumb Postavi postavljena je nova lozinka. Ako korisnik još želi mijenjati druge podatke, npr. adresu, telefon itd. upisuje u texbox nove podatke te kada klikne na gumb Spremi promjene novi podaci se pohranjuju u bazu podataka. Zatvara se forma i time je završila ova aktivnost.
+
+
 **Dijagram slijeda - Upravljanje korisničkim računom**
 
 
