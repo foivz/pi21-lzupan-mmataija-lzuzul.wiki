@@ -200,6 +200,8 @@ Ovaj dijagram aktivnosti prikazuje dodavanje novog zaposlenika u sustav. Samo ad
 
 **Dijagram slijeda - Prijava**
 
+Dijagram slijeda prikazuje administratorov slijed dodavanja novog hotela ili pregled već postojećeg. Kod dolaska na formu PregledHotela klikom na gumb "Dodaj Hotel" otvara se forma DodajHtoel koja dohvaća podatke iz repozitorija te se provjeravaju podaci. Zatim se spaja na bazu podataka te se iz nje dohvaćaju podaci, kada više nije potrebno dohvaćati podatke odspaja se s baze podataka. Po završetku se administratoru prikazuje poruka o uspješnom dodavanju hotela ili poruka pogreške u slučaju da je došlo do iste. 
+
 ![DijagramSlijedaPrijaviSe](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/DijagramSlijedaPrijaviSe.vpd.png?raw=true)
 
 ### 2.7.4 Prikaz izvješća
@@ -244,6 +246,9 @@ Ovaj dijagram aktivnosti prikazuje rezervaciju sobe u hotelu. Sobu može rezervi
 
 
 **Dijagram slijeda - Rezervacija sobe**
+
+Dijagram slijeda prikazuje gostov slijed koraka za rezerviranje sobe. Kod dolaska na formu PregledSoba klikom na odabranu sobu i klikom na gumb "Rezerviraj sobu" dohvaća se selektirana soba te se otvara forma RezervirajSobu. Zatim gost unosi osobne podatke koji se šalju formi za unos osobnih podataka te se ti podaci vraćaju rezervaciji. Prilikom rezervacije također je potrebno dohvatiti rezervirane ležajeve kako ne bi došlo do dupliciranja, a to se dohvaća iz repozitorija. Na ekranu se tada prikazuje forma za rezervaciju sobu. Rezervacija se kreira putem forme za Rezervaciju, podaci o sobama se dohvaćaju iz repozitorija. Za dodavanje rezervacije sobe i azuriranje broja slobodnih soba potrebno je povezati se s bazom podataka, te se po zavrsetku odjaviti. Ukoliko nije došlo do pogrešaka, gostu se prikazuje poruka o uspješnoj rezervaciji sobe te se osvježavaju sobe. Ukoliko je došlo do pogreške prilikom rzeervacije sobe, gostu se prikazuje poruka o neuspješnoj rezervaciji sobe.
+
 ![Rezervacija sobe](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/rezervacija%20sobe.png?raw=true)
 
 ### 2.7.6 Postavljanje upita
