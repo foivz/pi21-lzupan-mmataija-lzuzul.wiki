@@ -189,6 +189,8 @@ Ovaj dijagram aktivnosti prikazuje dodavanje novog zaposlenika u sustav. Samo ad
 
 **Dijagram slijeda - Prijava**
 
+![DijagramSlijedaPrijaviSe](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/DijagramSlijedaPrijaviSe.vpd.png?raw=true)
+
 ### 2.7.4 Prikaz izvješća
 
 **Dijagram klasa - Prikaz izvješća**
