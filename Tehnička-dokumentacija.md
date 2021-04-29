@@ -122,6 +122,7 @@ Dijagram prikazuje zajedničke slučajeve korištenja svih korisnika, odnosno ad
 ![Dodavanje/pregled hotela](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/dodavanje_i_pregled_hotela.vpd.png?raw=true)
 
 **Forma - Dodavanje hotela**
+
 ![DodavanjeHotela](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/DodavanjeHotela.PNG?raw=true) 
 
 **Forma - Pregled hotela**
@@ -151,6 +152,7 @@ Dijagram slijeda prikazuje administratorov slijed dodavanja novog hotela ili pre
 ![Dodavanje/pregled/brisanje/azuriranje/rezervacija sobe](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/dodavanje_pregled_brisanje_azuriranje_rezervacija%20sobe..vpd.png?raw=true)
 
 **Forma - Dodavanje sobe**
+
 ![FormaDodavanjeSobe](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/DodajSobu.PNG?raw=true)
 
 **Forma - Pregled sobe**
@@ -203,6 +205,8 @@ Ovaj dijagram aktivnosti prikazuje dodavanje novog zaposlenika u sustav. Samo ad
 
 **Dijagram slijeda - Prijava**
 
+![DijagramSlijedaPrijava](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/DijagramSlijedaPrijava.vpd.png?raw=true)
+
 Na početku se zaposlenik/admin nalazi na Formi FormPocetnastranica, nakon toga klikne na Prijavi se. Zatim mu se otvara Forma FormPrijava, te unosi korisničko ime i lozinku te klikne na gumb prijavi se. Nakon toga slijedi provjera ispravnosti unesenih podataka. Ukoliko je zaposlenik/admin unio dobre podatke tada je autenticiran(odnosno, prijavljen u aplikaciju), inače se ispisuje pogreška.
 
 ### 2.7.4 Prikaz izvješća
@@ -222,6 +226,8 @@ Ovaj dijagram aktivnosti prikazuje pregled izvještaja. Otvara forma za pregled 
 Sljedeći dijagram aktivnosti prikazuje kreiranje izvještaja. Zaposlenik može kreirati izvještaje. Otvara forma za kreiranje izvještaja. Zaposlenik zatim odabire rezervacije i statuse soba koje želi pregledati odnosno prikazati. Dohvaćaju se podaci iz baze i kreira se izvještaj. 
 
 **Dijagram slijeda - Prikaz izvješća**
+
+![DijagramSlijedaZaposlenikKreiranjeIzvjesca](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/DijagramSlijedaZaposlenkKreiranjeIzvjesca.vpd.png?raw=true)
 
 Zaposlenik se nalazi na Formi FormPocetna, zatim odabire opciju PrikazIzvjesca. Zatim se otvara forma za prikaz izvješća. Objekt FormIzvjesce šalje sebi poruke DohvatiBrojeveSoba(TrenutniHotel), DohvatiRezervacijeSoba(dohvacenaSoba), DohvatiVremenskiPeriod(vremenskiPeriod), IzvjestajZaTajPeriod(dohvacenaSoba, vremenskiPeriod) i DodajUIzvjesce(IzvjestajZaTajPeriod) kako bi se generirao i prikazao izvještaj zaposleniku.
 
