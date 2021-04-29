@@ -203,7 +203,7 @@ Ovaj dijagram aktivnosti prikazuje dodavanje novog zaposlenika u sustav. Samo ad
 
 **Dijagram slijeda - Prijava**
 
-![DijagramSlijedaPrijaviSe](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/DijagramSlijedaPrijaviSe.vpd.png?raw=true)
+Na početku se zaposlenik/admin nalazi na Formi FormPocetnastranica, nakon toga klikne na Prijavi se. Zatim mu se otvara Forma FormPrijava, te unosi korisničko ime i lozinku te klikne na gumb prijavi se. Nakon toga slijedi provjera ispravnosti unesenih podataka. Ukoliko je zaposlenik/admin unio dobre podatke tada je autenticiran(odnosno, prijavljen u aplikaciju), inače se ispisuje pogreška.
 
 ### 2.7.4 Prikaz izvješća
 
@@ -223,7 +223,7 @@ Sljedeći dijagram aktivnosti prikazuje kreiranje izvještaja. Zaposlenik može 
 
 **Dijagram slijeda - Prikaz izvješća**
 
-![DijagramSlijedaKreiranjeIzvjesca](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/DijagramSlijedaKreiranjeIzvjesca.vpd.png?raw=true)
+Zaposlenik se nalazi na Formi FormPocetna, zatim odabire opciju PrikazIzvjesca. Zatim se otvara forma za prikaz izvješća. Objekt FormIzvjesce šalje sebi poruke DohvatiBrojeveSoba(TrenutniHotel), DohvatiRezervacijeSoba(dohvacenaSoba), DohvatiVremenskiPeriod(vremenskiPeriod), IzvjestajZaTajPeriod(dohvacenaSoba, vremenskiPeriod) i DodajUIzvjesce(IzvjestajZaTajPeriod) kako bi se generirao i prikazao izvještaj zaposleniku.
 
 ### 2.7.5 Rezervacija sobe
 
