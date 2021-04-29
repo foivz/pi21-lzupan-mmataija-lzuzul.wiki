@@ -149,18 +149,14 @@ Ovaj dijagram aktivnosti prikazuje dodavanje novog hotela u sustav. Administrato
 
 ![PregledSoba](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/PregledSoba.PNG?raw=true)
 
-**Dijagram aktivnosti - Dodavanje i rezervacija sobe**
+**Dijagram aktivnosti - Dodavanje sobe**
 
 ![dodavanje_nove_sobe](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/aktivnost_dodavanje_nove_sobe.vpd.png?raw=true)
 
 Sljedeći dijagram aktivnosti prikazuje dodavanje nove sobe u sustav. Sobu u sustav može dodavati administrator ili zaposlenik. Otvara forma za unos podataka nove sobe. Korisnik zatim unosi broj sobe, OIB hotela kojemu pripada soba, veličina, kapacitet, sadržaj same sobe te sadržaj pripadajuće kupaonice, napomena, status, parkiralište i postavlja se slika sobe. Nakon ispune svih podataka klikne na gumb Dodaj sobu. Zatim se provjerava postoji li već u sustavu tava soba. Ako postoji sustav javlja poruku greške, inače unosi se nova soba u bazu.
 
-![Rezervacija sobe](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/aktivnost_RezervacijaSobe.vpd.png?raw=true)
 
-Ovaj dijagram aktivnosti prikazuje rezervaciju sobe u hotelu. Sobu može rezervirati samo gost.  Otvara forma za unos podataka nove sobe. Korisnik zatim unosi broj sobe, svoj OIB, datum rezervacije, datum planiranog dolaska i odlaska te prilikom unosa prikaže mu se određena cijena usluge. Nakon ispune svih podataka korisnik klikne na gumb Rezerviraj. Korisnik može imati više rezervacija, ali se provjerava je li odabrana soba zauzeta. Ako je soba zauzeta sustav javlja poruku greške, inače se soba rezervira.
-
-
-**Dijagram slijeda - Dodavanje/pregled/brisanje/azuriranje/rezervacija sobe**
+**Dijagram slijeda - Dodavanje/pregled/brisanje/ažuriranje sobe**
 
 ### 2.7.3 Prijava
 
@@ -180,11 +176,16 @@ Ovaj dijagram aktivnosti prikazuje rezervaciju sobe u hotelu. Sobu može rezervi
 
 ![DodavanjeZaposlenikaForma](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/DodavanjeZaposlenika.PNG?raw=truehttps://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/DodavanjeZaposlenikahttps://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/DodavanjeZaposlenika.PNG?raw=true.PNG?raw=true)
 
-**Dijagram aktivnosti - Prijava**
+**Dijagram aktivnosti - Prijava i dodavanje zaposlenika**
 
 ![Prijava korisnika](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/aktivnost_prijava.vpd.png?raw=true)
 
 Prvi prikaz aktivnosti odnosi se na samu prijavu u aplikaciju. Korisniku se prikazuje forma za prijavu, u kojoj korisnik unosi svoje podatke, e-mail i lozinku, te klikne na gumb za prijavu. Ukoliko se uneseni podaci ne poklapaju, korisniku se prikazuje poruka o neuspješnoj prijavi te ponovno unosi podatke za prijavu sve dok se podaci nisu validni. Ukoliko je validacija podataka dobra korisniku se prikazuje poruka o uspješnoj prijavi te time završava aktivnost prijave. Zatimse otvara određena forma, ovisno o korisnikovoj ulozi (administrator ili zaposlenik).
+
+![dodavanje_zaposlenika](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/aktivnost_Dodavanje_zaposlenika.vpd.png?raw=true)
+
+Ovaj dijagram aktivnosti prikazuje dodavanje novog zaposlenika u sustav. Samo administrator može dodavati novog zaposlenika. Otvara forma za popunjavanje podataka o novom hotelu.  Korisnik zatim unosi OIB novog zaposlenika, OIB hotela u kojem radi, id tipa zaposlenika kojemu pripada, ime, prezime, IBAN, datum rođenja, email, adresa, korisničko ime, odabranu sliku profila i telefon. Nakon ispune svih podataka klikne na gumb Dodaj zaposlenika. Zatim sustav provjerava postoji li već zaposlenik u sustavu. Ukoliko postoji sustav javlja poruku greške, u suprotnom unosi se novi zaposlenik.
+
 
 **Dijagram slijeda - Prijava**
 
@@ -194,7 +195,19 @@ Prvi prikaz aktivnosti odnosi se na samu prijavu u aplikaciju. Korisniku se prik
 
 ![Prikaz izvješća](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/PrikazIzvjesca.vpd.png?raw=true)
 
-**Dijagram aktivnosti - Prikaz izvješća**
+**Dijagram aktivnosti - Prikaz i kreiranje izvješća**
+
+![Prikaz izvještaja](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/aktivnost_Pregled%20izvjestaja.vpd.png?raw=true)
+
+Ovaj dijagram aktivnosti prikazuje pregled izvještaja. Otvara forma za pregled izvještaja. Zaposlenik zatim odabire izvještaje koje želi pregledati odnosno prikazati. Željeni izvještaji dohvaćaju se iz baze i prikazuju. 
+
+![kreiranje izvještaja](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/aktivnost_Kreiraj_izvjesce.vpd.png?raw=true)
+
+Sljedeći dijagram aktivnosti prikazuje kreiranje izvještaja. Zaposlenik može kreirati izvještaje. Otvara forma za kreiranje izvještaja. Zaposlenik zatim odabire rezervacije i statuse soba koje želi pregledati odnosno prikazati. Dohvaćaju se podaci iz baze i kreira se izvještaj. 
+
+
+
+
 
 **Dijagram slijeda - Prikaz izvješća**
 
@@ -213,6 +226,11 @@ Prvi prikaz aktivnosti odnosi se na samu prijavu u aplikaciju. Korisniku se prik
 ![UnosOsobnihPodataka](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/UnosOsobnihPodataka.PNG?raw=true)
 
 **Dijagram aktivnosti - Rezervacija sobe**
+
+![Rezervacija sobe](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/aktivnost_RezervacijaSobe.vpd.png?raw=true)
+
+Ovaj dijagram aktivnosti prikazuje rezervaciju sobe u hotelu. Sobu može rezervirati samo gost.  Otvara forma za unos podataka nove sobe. Korisnik zatim unosi broj sobe, svoj OIB, datum rezervacije, datum planiranog dolaska i odlaska te prilikom unosa prikaže mu se određena cijena usluge. Nakon ispune svih podataka korisnik klikne na gumb Rezerviraj. Korisnik može imati više rezervacija, ali se provjerava je li odabrana soba zauzeta. Ako je soba zauzeta sustav javlja poruku greške, inače se soba rezervira.
+
 
 **Dijagram slijeda - Rezervacija sobe**
 
