@@ -138,7 +138,8 @@ Ovaj dijagram aktivnosti prikazuje dodavanje novog hotela u sustav. Administrato
 
 Ovaj dijagram aktivnosti prikazuje ažuriranje i brisanje hotela. Administrator odnosno zaposlenik mogu brisati/ažurirati hotel. Otvara se forma za Pregled hotela. Korisnik odabire hotel i klikne na gumb "Ažuriraj" ili "Obriši". Ukoliko korisnik klikne na "Obriši" otvara se pop-up prozor koji korisnika pita želi li obrisati hotel. Ako korisnik odabere "Da" hotel se briše iz baze, u suprotnom ga vraća na "Pregled hotela". Ako korisnik odabere "Ažuriraj hotel" otvara se forma za ažuriranje gdje su prikazani svi podaci koje korisnik može uređivati. Na kraju kada klikne "Postavi" unesene promjene se spremaju i time završava ova aktivnost.
 
-**Dijagram slijeda - Dodavanje hotela**
+**Dijagram slijeda - Dodavanje/pregled hotela**
+![dodavanje/pregled hotela](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/pregled_dodavanje%20hotela.vpd.png?raw=true)
 
 ### 2.7.2 Dodavanje/pregled/brisanje/ažuriranje sobe
 
@@ -245,6 +246,7 @@ Ovaj dijagram aktivnosti prikazuje rezervaciju sobe u hotelu. Sobu može rezervi
 
 
 **Dijagram slijeda - Rezervacija sobe**
+![Rezervacija sobe](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/rezervacija%20sobe.png?raw=true)
 
 ### 2.7.6 Postavljanje upita
 
