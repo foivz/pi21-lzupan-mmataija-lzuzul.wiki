@@ -122,7 +122,7 @@ Dijagram prikazuje zajedničke slučajeve korištenja svih korisnika, odnosno ad
 ![Dodavanje/pregled hotela](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/dodavanje_i_pregled_hotela.vpd.png?raw=true)
 
 **Forma - Dodavanje hotela**
-![DodavanjeHotela](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/DodavanjeHotela.PNG?raw=true)
+![DodavanjeHotela](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/DodavanjeHotela.PNG?raw=true) 
 
 **Forma - Pregled hotela**
 
@@ -131,6 +131,8 @@ Dijagram prikazuje zajedničke slučajeve korištenja svih korisnika, odnosno ad
 **Dijagram aktivnosti - Dodavanje hotela**
 
 ![dodavanje_hotela](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/aktivnost_Dodavanje%20novog%20hotela.png?raw=true)
+
+Ovaj dijagram aktivnosti prikazuje dodavanje novog hotela u sustav. Administratoru se otvara forma za popunjavanje podataka o novom hotelu.  Korisnik zatim unosi OIB novog hotela, naziv, telefon, adresu, e-mail i kapacitet te nakon ispune svih podataka klikne na gumb Dodaj hotel. Zatim sustav provjerava postoji li već hotel. Ukoliko postoji sustav javlja poruku greške, u suprotnom unosi se novi hotel.
 
 **Dijagram slijeda - Dodavanje hotela**
 
