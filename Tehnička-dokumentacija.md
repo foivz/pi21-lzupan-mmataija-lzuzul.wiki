@@ -167,7 +167,7 @@ Sljedeći dijagram aktivnosti prikazuje dodavanje nove sobe u sustav. Sobu u sus
 Ovaj dijagram aktivnosti prikazuje ažuriranje i brisanje sobe. Administrator odnosno zaposlenik mogu brisati/ažurirati sobe. Otvara se forma za Pregled soba. Korisnik odabire sobu i klikne na gumb "Ažuriraj" ili "Obriši". Ukoliko korisnik klikne na "Obriši" otvara se pop-up prozor koji korisnika pita želi li obrisati sobu. Ako korisnik odabere "Da" soba se briše iz baze, u suprotnom ga vraća na "Pregled sobe". Ako korisnik odabere "Ažuriraj sobu" otvara se forma za ažuriranje gdje su prikazani svi podaci koje korisnik može uređivati. Na kraju kada klikne "Postavi" unesene promjene se spremaju i time završava ova aktivnost.
 
 
-**Dijagram slijeda - Dodavanje/pregled/brisanje/ažuriranje sobe**
+
 
 ### 2.7.3 Prijava
 
@@ -263,7 +263,6 @@ Ovaj dijagram aktivnosti prikazuje rezervaciju sobe u hotelu. Sobu može rezervi
 Ovaj dijagram aktivnosti prikazuje postavljenje upita. Gost može postavljati upite. Otvara se forma za postavljanje upita. Gost u pripadajući textbox postavlja upit. Zatim klikne na gumb Pošalji upit te se upit šalje zaposleniku. Time završava ova aktivnost.
 
 
-**Dijagram slijeda - Postavljanje upita**
 
 ### 2.7.7 Upravljanje korisničkim računom
 
@@ -282,7 +281,6 @@ Ovaj dijagram aktivnosti prikazuje postavljenje upita. Gost može postavljati up
 Ovaj dijagram aktivnosti prikazuje upravljanje korisničkim računom. Otvara se forma korisnički račun te korisnik može birati hoće li mijenjati lozinku ili općenito podatke. Ukoliko odabere promijeni lozinku, otvara se nova forma za postavljanje lozinke te kada upiše novu lozinku i klikne na gumb Postavi postavljena je nova lozinka. Ako korisnik još želi mijenjati druge podatke, npr. adresu, telefon itd. upisuje u texbox nove podatke te kada klikne na gumb Spremi promjene novi podaci se pohranjuju u bazu podataka. Zatvara se forma i time je završila ova aktivnost.
 
 
-**Dijagram slijeda - Upravljanje korisničkim računom**
 
 
 ## 2.8 ERA model
