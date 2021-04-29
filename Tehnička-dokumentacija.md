@@ -149,7 +149,16 @@ Ovaj dijagram aktivnosti prikazuje dodavanje novog hotela u sustav. Administrato
 
 ![PregledSoba](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/PregledSoba.PNG?raw=true)
 
-**Dijagram aktivnosti - Dodavanje/pregled/brisanje/azuriranje/rezervacija sobe**
+**Dijagram aktivnosti - Dodavanje i rezervacija sobe**
+
+![dodavanje_nove_sobe](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/aktivnost_dodavanje_nove_sobe.vpd.png?raw=true)
+
+Sljedeći dijagram aktivnosti prikazuje dodavanje nove sobe u sustav. Sobu u sustav može dodavati administrator ili zaposlenik. Otvara forma za unos podataka nove sobe. Korisnik zatim unosi broj sobe, OIB hotela kojemu pripada soba, veličina, kapacitet, sadržaj same sobe te sadržaj pripadajuće kupaonice, napomena, status, parkiralište i postavlja se slika sobe. Nakon ispune svih podataka klikne na gumb Dodaj sobu. Zatim se provjerava postoji li već u sustavu tava soba. Ako postoji sustav javlja poruku greške, inače unosi se nova soba u bazu.
+
+![Rezervacija sobe](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/aktivnost_RezervacijaSobe.vpd.png?raw=true)
+
+Ovaj dijagram aktivnosti prikazuje rezervaciju sobe u hotelu. Sobu može rezervirati samo gost.  Otvara forma za unos podataka nove sobe. Korisnik zatim unosi broj sobe, svoj OIB, datum rezervacije, datum planiranog dolaska i odlaska te prilikom unosa prikaže mu se određena cijena usluge. Nakon ispune svih podataka korisnik klikne na gumb Rezerviraj. Korisnik može imati više rezervacija, ali se provjerava je li odabrana soba zauzeta. Ako je soba zauzeta sustav javlja poruku greške, inače se soba rezervira.
+
 
 **Dijagram slijeda - Dodavanje/pregled/brisanje/azuriranje/rezervacija sobe**
 
