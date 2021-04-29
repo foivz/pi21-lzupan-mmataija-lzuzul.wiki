@@ -246,6 +246,11 @@ Ovaj dijagram aktivnosti prikazuje rezervaciju sobe u hotelu. Sobu može rezervi
 
 **Dijagram aktivnosti - Postavljanje upita**
 
+![postavljanje upita](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/AktivnostUpit.png?raw=true)
+
+Ovaj dijagram aktivnosti prikazuje postavljenje upita. Gost može postavljati upite. Otvara se forma za postavljanje upita. Gost u pripadajući textbox postavlja upit. Zatim klikne na gumb Pošalji upit te se upit šalje zaposleniku. Time završava ova aktivnost.
+
+
 **Dijagram slijeda - Postavljanje upita**
 
 ### 2.7.7 Upravljanje korisničkim računom
