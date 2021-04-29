@@ -139,6 +139,9 @@ Ovaj dijagram aktivnosti prikazuje dodavanje novog hotela u sustav. Administrato
 Ovaj dijagram aktivnosti prikazuje ažuriranje i brisanje hotela. Administrator odnosno zaposlenik mogu brisati/ažurirati hotel. Otvara se forma za Pregled hotela. Korisnik odabire hotel i klikne na gumb "Ažuriraj" ili "Obriši". Ukoliko korisnik klikne na "Obriši" otvara se pop-up prozor koji korisnika pita želi li obrisati hotel. Ako korisnik odabere "Da" hotel se briše iz baze, u suprotnom ga vraća na "Pregled hotela". Ako korisnik odabere "Ažuriraj hotel" otvara se forma za ažuriranje gdje su prikazani svi podaci koje korisnik može uređivati. Na kraju kada klikne "Postavi" unesene promjene se spremaju i time završava ova aktivnost.
 
 **Dijagram slijeda - Dodavanje/pregled hotela**
+
+Dijagram slijeda prikazuje administratorov slijed dodavanja novog hotela ili pregled već postojećeg. Kod dolaska na formu PregledHotela klikom na gumb "Dodaj Hotel" otvara se forma DodajHtoel koja dohvaća podatke iz repozitorija te se provjeravaju podaci. Zatim se spaja na bazu podataka te se iz nje dohvaćaju podaci, kada više nije potrebno dohvaćati podatke odspaja se s baze podataka. Po završetku se administratoru prikazuje poruka o uspješnom dodavanju hotela ili poruka pogreške u slučaju da je došlo do iste. 
+
 ![dodavanje/pregled hotela](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/pregled_dodavanje%20hotela.vpd.png?raw=true)
 
 ### 2.7.2 Dodavanje/pregled/brisanje/ažuriranje sobe
@@ -199,8 +202,6 @@ Ovaj dijagram aktivnosti prikazuje dodavanje novog zaposlenika u sustav. Samo ad
 
 
 **Dijagram slijeda - Prijava**
-
-Dijagram slijeda prikazuje administratorov slijed dodavanja novog hotela ili pregled već postojećeg. Kod dolaska na formu PregledHotela klikom na gumb "Dodaj Hotel" otvara se forma DodajHtoel koja dohvaća podatke iz repozitorija te se provjeravaju podaci. Zatim se spaja na bazu podataka te se iz nje dohvaćaju podaci, kada više nije potrebno dohvaćati podatke odspaja se s baze podataka. Po završetku se administratoru prikazuje poruka o uspješnom dodavanju hotela ili poruka pogreške u slučaju da je došlo do iste. 
 
 ![DijagramSlijedaPrijaviSe](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/DijagramSlijedaPrijaviSe.vpd.png?raw=true)
 
