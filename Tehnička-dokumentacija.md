@@ -182,6 +182,10 @@ Ovaj dijagram aktivnosti prikazuje rezervaciju sobe u hotelu. Sobu može rezervi
 
 **Dijagram aktivnosti - Prijava**
 
+![Prijava korisnika](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/aktivnost_prijava.vpd.png?raw=true)
+
+Prvi prikaz aktivnosti odnosi se na samu prijavu u aplikaciju. Korisniku se prikazuje forma za prijavu, u kojoj korisnik unosi svoje podatke, e-mail i lozinku, te klikne na gumb za prijavu. Ukoliko se uneseni podaci ne poklapaju, korisniku se prikazuje poruka o neuspješnoj prijavi te ponovno unosi podatke za prijavu sve dok se podaci nisu validni. Ukoliko je validacija podataka dobra korisniku se prikazuje poruka o uspješnoj prijavi te time završava aktivnost prijave. Zatimse otvara određena forma, ovisno o korisnikovoj ulozi (administrator ili zaposlenik).
+
 **Dijagram slijeda - Prijava**
 
 ### 2.7.4 Prikaz izvješća
