@@ -128,17 +128,21 @@ Dijagram prikazuje zajedničke slučajeve korištenja svih korisnika, odnosno ad
 
 ![PregledHotela]( https://raw.githubusercontent.com/foivz/pi21-lzupan-mmataija-lzuzul/master/PopisHotela.PNG)
 
-**Dijagram aktivnosti - Dodavanje hotela**
+**Dijagram aktivnosti - Dodavanje/ažuriranje i brisanje hotela**
 
 ![dodavanje_hotela](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/aktivnost_Dodavanje%20novog%20hotela.png?raw=true)
 
 Ovaj dijagram aktivnosti prikazuje dodavanje novog hotela u sustav. Administratoru se otvara forma za popunjavanje podataka o novom hotelu.  Korisnik zatim unosi OIB novog hotela, naziv, telefon, adresu, e-mail i kapacitet te nakon ispune svih podataka klikne na gumb Dodaj hotel. Zatim sustav provjerava postoji li već hotel. Ukoliko postoji sustav javlja poruku greške, u suprotnom unosi se novi hotel.
 
+![azuriranje i brisanje hotela](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/aktivnost_azuriranje_i_brisanje_hotela.vpd.png?raw=true)
+
+Ovaj dijagram aktivnosti prikazuje ažuriranje i brisanje hotela. Administrator odnosno zaposlenik mogu brisati/ažurirati hotel. Otvara se forma za Pregled hotela. Korisnik odabire hotel i klikne na gumb "Ažuriraj" ili "Obriši". Ukoliko korisnik klikne na "Obriši" otvara se pop-up prozor koji korisnika pita želi li obrisati hotel. Ako korisnik odabere "Da" hotel se briše iz baze, u suprotnom ga vraća na "Pregled hotela". Ako korisnik odabere "Ažuriraj hotel" otvara se forma za ažuriranje gdje su prikazani svi podaci koje korisnik može uređivati. Na kraju kada klikne "Postavi" unesene promjene se spremaju i time završava ova aktivnost.
+
 **Dijagram slijeda - Dodavanje hotela**
 
-### 2.7.2 Dodavanje/pregled/brisanje/azuriranje/rezervacija sobe
+### 2.7.2 Dodavanje/pregled/brisanje/ažuriranje sobe
 
-**Dijagram klasa - Dodavanje/pregled/brisanje/azuriranje/rezervacija sobe**
+**Dijagram klasa - Dodavanje/pregled/brisanje/ažuriranje sobe**
 
 ![Dodavanje/pregled/brisanje/azuriranje/rezervacija sobe](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/dodavanje_pregled_brisanje_azuriranje_rezervacija%20sobe..vpd.png?raw=true)
 
@@ -149,11 +153,17 @@ Ovaj dijagram aktivnosti prikazuje dodavanje novog hotela u sustav. Administrato
 
 ![PregledSoba](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/PregledSoba.PNG?raw=true)
 
-**Dijagram aktivnosti - Dodavanje sobe**
+**Dijagram aktivnosti - Dodavanje/ ažuriranje i brisanje sobe**
 
 ![dodavanje_nove_sobe](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/aktivnost_dodavanje_nove_sobe.vpd.png?raw=true)
 
 Sljedeći dijagram aktivnosti prikazuje dodavanje nove sobe u sustav. Sobu u sustav može dodavati administrator ili zaposlenik. Otvara forma za unos podataka nove sobe. Korisnik zatim unosi broj sobe, OIB hotela kojemu pripada soba, veličina, kapacitet, sadržaj same sobe te sadržaj pripadajuće kupaonice, napomena, status, parkiralište i postavlja se slika sobe. Nakon ispune svih podataka klikne na gumb Dodaj sobu. Zatim se provjerava postoji li već u sustavu tava soba. Ako postoji sustav javlja poruku greške, inače unosi se nova soba u bazu.
+
+
+![ažuriranje i brisanje sobe](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/aktivnost_azuriranje_i_brisanje_sobe.vpd.png?raw=true)
+
+
+Ovaj dijagram aktivnosti prikazuje ažuriranje i brisanje sobe. Administrator odnosno zaposlenik mogu brisati/ažurirati sobe. Otvara se forma za Pregled soba. Korisnik odabire sobu i klikne na gumb "Ažuriraj" ili "Obriši". Ukoliko korisnik klikne na "Obriši" otvara se pop-up prozor koji korisnika pita želi li obrisati sobu. Ako korisnik odabere "Da" soba se briše iz baze, u suprotnom ga vraća na "Pregled sobe". Ako korisnik odabere "Ažuriraj sobu" otvara se forma za ažuriranje gdje su prikazani svi podaci koje korisnik može uređivati. Na kraju kada klikne "Postavi" unesene promjene se spremaju i time završava ova aktivnost.
 
 
 **Dijagram slijeda - Dodavanje/pregled/brisanje/ažuriranje sobe**
