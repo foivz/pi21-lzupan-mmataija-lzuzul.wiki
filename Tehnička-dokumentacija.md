@@ -218,11 +218,9 @@ Ovaj dijagram aktivnosti prikazuje pregled izvještaja. Otvara forma za pregled 
 
 Sljedeći dijagram aktivnosti prikazuje kreiranje izvještaja. Zaposlenik može kreirati izvještaje. Otvara forma za kreiranje izvještaja. Zaposlenik zatim odabire rezervacije i statuse soba koje želi pregledati odnosno prikazati. Dohvaćaju se podaci iz baze i kreira se izvještaj. 
 
-
-
-
-
 **Dijagram slijeda - Prikaz izvješća**
+
+![DijagramSlijedaKreiranjeIzvjesca](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/blob/master/DijagramSlijedaKreiranjeIzvjesca.vpd.png?raw=true)
 
 ### 2.7.5 Rezervacija sobe
 
