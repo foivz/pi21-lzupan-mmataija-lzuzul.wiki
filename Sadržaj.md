@@ -1,1 +1,0 @@
-[1. Specifikacija korisničkih zahtjeva](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/wiki/Tehni%C4%8Dka-dokumentacija#1-specifikacija-korisni%C4%8Dkih-zahtjeva)
