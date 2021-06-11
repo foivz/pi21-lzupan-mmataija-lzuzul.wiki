@@ -36,6 +36,6 @@ Prilikom dolaska gosta u hotel, zaposlenik ga prijavljuje i po odlasku ga odjavl
 
 ## Sadržaj
 
-[1. Projektna dokumentacija](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/wiki/Projektna-dokumentacija)
+[Projektna dokumentacija](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/wiki/Projektna-dokumentacija)
 
-[2. Tehnička dokumentacija](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/wiki/Tehni%C4%8Dka-dokumentacija)
+[Tehnička dokumentacija](https://github.com/foivz/pi21-lzupan-mmataija-lzuzul/wiki/Tehni%C4%8Dka-dokumentacija)
